@@ -1,0 +1,9 @@
+  1           0 RESUME                   0
+
+  2           2 LOAD_FAST                0 (x)
+              4 LOAD_FAST                0 (x)
+              6 BINARY_OP                0 (+)
+             10 STORE_FAST               1 (result)
+
+  3          12 LOAD_FAST                1 (result)
+             14 RETURN_VALUE

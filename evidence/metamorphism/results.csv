@@ -1,0 +1,5 @@
+variant,python_version,sha256,source_bytes,bytecode_bytes,instructions,source_entropy,equivalence_percent,best_time_ns
+variant_a,3.12.3,c987c7a37d09fe98b8866fc8daaf72c4ed838a581f3aa12949a8728d51da06cb,35,12,5,3.8506,100.0,109.94
+variant_b,3.12.3,4cad75a7522832485078ef6b83831d669aa70dcec76462713f81142a24e9dc19,35,12,5,3.7719,100.0,109.81
+variant_c,3.12.3,a6fa41cf7c9741c9016338a879a8935e3cdbff60a4c209f67b1a070a36856ffa,55,16,7,3.7373,100.0,125.76
+variant_d,3.12.3,313a4d5a7b521beee9d0b9343950f5373f45fdee2cf6e5fbac6459899e9794ad,39,18,7,3.8308,100.0,127.21

@@ -1,0 +1,8 @@
+  1           0 RESUME                   0
+
+  2           2 LOAD_FAST                0 (x)
+              4 LOAD_CONST               1 (3)
+              6 BINARY_OP                5 (*)
+             10 LOAD_FAST                0 (x)
+             12 BINARY_OP               10 (-)
+             16 RETURN_VALUE

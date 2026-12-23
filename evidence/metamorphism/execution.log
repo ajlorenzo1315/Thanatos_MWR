@@ -1,0 +1,46 @@
+
+==================================================
+variant: variant_a
+python_version: 3.12.3
+sha256: c987c7a37d09fe98b8866fc8daaf72c4ed838a581f3aa12949a8728d51da06cb
+source_bytes: 35
+bytecode_bytes: 12
+instructions: 5
+source_entropy: 3.8506
+equivalence_percent: 100.0
+best_time_ns: 109.94
+
+==================================================
+variant: variant_b
+python_version: 3.12.3
+sha256: 4cad75a7522832485078ef6b83831d669aa70dcec76462713f81142a24e9dc19
+source_bytes: 35
+bytecode_bytes: 12
+instructions: 5
+source_entropy: 3.7719
+equivalence_percent: 100.0
+best_time_ns: 109.81
+
+==================================================
+variant: variant_c
+python_version: 3.12.3
+sha256: a6fa41cf7c9741c9016338a879a8935e3cdbff60a4c209f67b1a070a36856ffa
+source_bytes: 55
+bytecode_bytes: 16
+instructions: 7
+source_entropy: 3.7373
+equivalence_percent: 100.0
+best_time_ns: 125.76
+
+==================================================
+variant: variant_d
+python_version: 3.12.3
+sha256: 313a4d5a7b521beee9d0b9343950f5373f45fdee2cf6e5fbac6459899e9794ad
+source_bytes: 39
+bytecode_bytes: 18
+instructions: 7
+source_entropy: 3.8308
+equivalence_percent: 100.0
+best_time_ns: 127.21
+
+Results saved: /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/evidence/metamorphism/results.csv
