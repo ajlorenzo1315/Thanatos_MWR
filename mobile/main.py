@@ -16,6 +16,7 @@ from modules.storage import (
     create_demo_files,
     analyze_demo_files
 )
+from modules.exposure_ui import open_exposure_lab
 
 
 class ThanatosApp(App):
@@ -104,6 +105,18 @@ class ThanatosApp(App):
         )
 
         layout.add_widget(privacy_button)
+
+        exposure_button = Button(
+            text="Confidentiality laboratory",
+            background_color=(0.65, 0.3, 0.25, 1),
+            size_hint_y=0.15
+        )
+
+        exposure_button.bind(
+            on_press=lambda _: open_exposure_lab()
+        )
+
+        layout.add_widget(exposure_button)
 
         return layout
 
