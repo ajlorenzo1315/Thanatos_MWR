@@ -15,7 +15,7 @@ source.dir = .
 
 source.include_exts = py,png,jpg,kv,json,txt
 
-version = 0.5.0
+version = 0.5.3
 
 requirements = python3,kivy,pyjnius
 

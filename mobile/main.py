@@ -17,7 +17,8 @@ from modules.storage import (
     analyze_demo_files
 )
 from modules.exposure_ui import open_exposure_lab
-
+from modules.sms_ui import open_sms_lab
+import traceback
 
 class ThanatosApp(App):
 
@@ -118,6 +119,18 @@ class ThanatosApp(App):
 
         layout.add_widget(exposure_button)
 
+        sms_button = Button(
+            text="View laboratory SMS",
+            background_color=(0.1, 0.6, 0.45, 1),
+            size_hint_y=0.15
+        )
+
+        sms_button.bind(
+        on_release=self.show_sms_lab
+        )
+
+        layout.add_widget(sms_button)
+
         return layout
 
 
@@ -213,6 +226,23 @@ class ThanatosApp(App):
 
             print("[THANATOS_ERROR]", str(error))
 
+    def show_sms_lab(self, instance):
+
+        try:
+
+            open_sms_lab()
+
+        except Exception as error:
+
+            self.result.text = (
+                "Unable to open SMS laboratory\n"
+                f"{type(error).__name__}:\n"
+                f"{error}"
+            )
+
+            print("[THANATOS_SMS_ERROR]", str(error))
+
+            traceback.print_exc()
 
 if __name__ == "__main__":
     ThanatosApp().run()
