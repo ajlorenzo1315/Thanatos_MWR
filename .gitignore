@@ -1,0 +1,9 @@
+.venv/
+.buildozer/
+__pycache__/
+*.pyc
+.gradle/
+.idea/
+.env
+*.keystore
+*.jks

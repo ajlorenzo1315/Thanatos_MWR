@@ -1,0 +1,1 @@
+-rwxrwxrwx 1 ajlor ajlor 22M Dec 23 18:31 /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/mobile/bin/thanatosmwr-0.1.0-x86-debug.apk

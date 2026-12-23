@@ -1,0 +1,1490 @@
+--------- beginning of system
+--------- beginning of main
+12-23 16:24:47.913  1841  1841 D AndroidRuntime: >>>>>> START com.android.internal.os.WebViewZygoteInit uid 1053 <<<<<<
+12-23 16:24:47.924  1832  1832 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-23 16:24:48.717  2254  2254 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:24:48.775  2266  2266 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:24:48.835  2256  2256 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:24:49.115  2254  2254 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:24:49.146  2254  2254 D AndroidRuntime: Shutting down VM
+12-23 16:24:49.168  2254  2384 I AndroidRuntime: NOTE: attach of thread 'Binder:2254_2' failed
+12-23 16:24:49.197  2266  2266 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:24:49.207  2266  2266 D AndroidRuntime: Shutting down VM
+12-23 16:24:49.401  2256  2256 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:24:49.443  2256  2256 D AndroidRuntime: Shutting down VM
+12-23 16:26:14.443  4079  4079 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:26:14.533  4079  4079 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:26:14.539  4079  4079 D AndroidRuntime: Shutting down VM
+12-23 16:28:14.554  4197  4197 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:28:14.648  4197  4197 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:28:14.655  4197  4197 D AndroidRuntime: Shutting down VM
+12-23 16:30:14.713  4327  4327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:30:14.825  4327  4327 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:30:14.830  4327  4327 D AndroidRuntime: Shutting down VM
+12-23 16:32:15.010  4438  4438 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:32:15.093  4438  4438 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:32:15.099  4438  4438 D AndroidRuntime: Shutting down VM
+12-23 16:34:15.285  4531  4531 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:34:15.397  4531  4531 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:34:15.402  4531  4531 D AndroidRuntime: Shutting down VM
+12-23 16:36:15.456  4627  4627 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:36:15.616  4627  4627 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:36:15.620  4627  4627 D AndroidRuntime: Shutting down VM
+12-23 16:38:15.702  4719  4719 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:38:15.821  4719  4719 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:38:15.828  4719  4719 D AndroidRuntime: Shutting down VM
+12-23 16:40:10.718  4808  4808 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:40:10.818  4808  4808 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:40:10.823  4808  4808 D AndroidRuntime: Shutting down VM
+12-23 16:42:11.068  4949  4949 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:42:11.233  4949  4949 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:42:11.239  4949  4949 D AndroidRuntime: Shutting down VM
+12-23 16:44:11.159  5036  5036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:44:11.257  5036  5036 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:44:11.263  5036  5036 D AndroidRuntime: Shutting down VM
+12-23 16:46:11.322  5132  5132 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:46:11.421  5132  5132 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:46:11.424  5132  5132 D AndroidRuntime: Shutting down VM
+12-23 16:48:11.613  5218  5218 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:48:11.713  5218  5218 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:48:11.718  5218  5218 D AndroidRuntime: Shutting down VM
+12-23 16:50:11.775  5303  5303 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:50:11.870  5303  5303 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:50:11.874  5303  5303 D AndroidRuntime: Shutting down VM
+12-23 16:52:12.099  5409  5409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:52:12.237  5409  5409 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:52:12.244  5409  5409 D AndroidRuntime: Shutting down VM
+12-23 16:54:12.191  5497  5497 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:12.269  5497  5497 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:54:12.272  5497  5497 D AndroidRuntime: Shutting down VM
+12-23 16:56:12.492  5606  5606 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:56:12.678  5606  5606 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:56:12.681  5606  5606 D AndroidRuntime: Shutting down VM
+12-23 16:58:12.896  5691  5691 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:58:13.052  5691  5691 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 16:58:13.058  5691  5691 D AndroidRuntime: Shutting down VM
+12-23 17:00:12.852  5781  5781 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:00:12.936  5781  5781 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:00:12.942  5781  5781 D AndroidRuntime: Shutting down VM
+12-23 17:02:13.105  5870  5870 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:02:13.201  5870  5870 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:02:13.206  5870  5870 D AndroidRuntime: Shutting down VM
+12-23 17:04:13.215  5958  5958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:04:13.299  5958  5958 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:04:13.302  5958  5958 D AndroidRuntime: Shutting down VM
+12-23 17:06:13.412  6048  6048 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:06:13.513  6048  6048 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:06:13.516  6048  6048 D AndroidRuntime: Shutting down VM
+12-23 17:08:13.611  6132  6132 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:08:13.695  6132  6132 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:08:13.699  6132  6132 D AndroidRuntime: Shutting down VM
+12-23 17:10:13.958  6233  6233 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:10:14.142  6233  6233 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:10:14.150  6233  6233 D AndroidRuntime: Shutting down VM
+12-23 17:12:14.013  6328  6328 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:12:14.094  6328  6328 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:12:14.099  6328  6328 D AndroidRuntime: Shutting down VM
+12-23 17:14:14.212  6421  6421 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:14:14.291  6421  6421 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:14:14.295  6421  6421 D AndroidRuntime: Shutting down VM
+12-23 17:16:14.356  6508  6508 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:16:14.437  6508  6508 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:16:14.443  6508  6508 D AndroidRuntime: Shutting down VM
+12-23 17:18:14.559  6594  6594 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:18:14.643  6594  6594 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:18:14.648  6594  6594 D AndroidRuntime: Shutting down VM
+12-23 17:20:14.714  6690  6690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:20:14.796  6690  6690 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:20:14.798  6690  6690 D AndroidRuntime: Shutting down VM
+12-23 17:22:14.894  6775  6775 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:22:14.976  6775  6775 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:22:14.979  6775  6775 D AndroidRuntime: Shutting down VM
+12-23 17:24:15.137  6864  6864 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:24:15.221  6864  6864 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:24:15.226  6864  6864 D AndroidRuntime: Shutting down VM
+12-23 17:26:15.403  6988  6988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:26:15.514  6988  6988 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:26:15.519  6988  6988 D AndroidRuntime: Shutting down VM
+12-23 17:28:15.552  7204  7204 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:28:15.717  7204  7204 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:28:15.721  7204  7204 D AndroidRuntime: Shutting down VM
+12-23 17:30:15.760  7301  7301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:30:15.848  7301  7301 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:30:15.854  7301  7301 D AndroidRuntime: Shutting down VM
+12-23 17:32:15.946  7393  7393 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:32:16.039  7393  7393 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:32:16.044  7393  7393 D AndroidRuntime: Shutting down VM
+12-23 17:34:16.214  7484  7484 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:34:16.301  7484  7484 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:34:16.307  7484  7484 D AndroidRuntime: Shutting down VM
+12-23 17:36:11.578  7575  7575 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:36:11.759  7575  7575 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:36:11.770  7575  7575 D AndroidRuntime: Shutting down VM
+12-23 17:38:11.470  7664  7664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:38:11.557  7664  7664 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:38:11.560  7664  7664 D AndroidRuntime: Shutting down VM
+12-23 17:40:11.680  7754  7754 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:40:11.767  7754  7754 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:40:11.772  7754  7754 D AndroidRuntime: Shutting down VM
+12-23 17:42:11.843  7856  7856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:42:11.934  7856  7856 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:42:11.939  7856  7856 D AndroidRuntime: Shutting down VM
+12-23 17:44:12.065  7955  7955 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:44:12.148  7955  7955 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:44:12.152  7955  7955 D AndroidRuntime: Shutting down VM
+12-23 17:46:12.244  8054  8054 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:46:12.332  8054  8054 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:46:12.336  8054  8054 D AndroidRuntime: Shutting down VM
+12-23 17:48:12.468  8145  8145 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:48:12.561  8145  8145 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:48:12.566  8145  8145 D AndroidRuntime: Shutting down VM
+12-23 17:50:12.652  8230  8230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:50:12.737  8230  8230 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:50:12.740  8230  8230 D AndroidRuntime: Shutting down VM
+12-23 17:52:12.851  8317  8317 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:52:12.943  8317  8317 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:52:12.947  8317  8317 D AndroidRuntime: Shutting down VM
+12-23 17:54:13.004  8408  8408 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:54:13.082  8408  8408 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:54:13.086  8408  8408 D AndroidRuntime: Shutting down VM
+12-23 17:56:13.246  8512  8512 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:56:13.353  8512  8512 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:56:13.356  8512  8512 D AndroidRuntime: Shutting down VM
+12-23 17:58:13.458  8597  8597 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 17:58:13.540  8597  8597 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 17:58:13.546  8597  8597 D AndroidRuntime: Shutting down VM
+12-23 18:00:13.676  8692  8692 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:00:13.772  8692  8692 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:00:13.777  8692  8692 D AndroidRuntime: Shutting down VM
+12-23 18:02:13.949  8778  8778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:02:14.051  8778  8778 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:02:14.055  8778  8778 D AndroidRuntime: Shutting down VM
+12-23 18:04:14.055  8873  8873 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:04:14.144  8873  8873 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:04:14.147  8873  8873 D AndroidRuntime: Shutting down VM
+12-23 18:06:14.336  8961  8961 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:06:14.433  8961  8961 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:06:14.435  8961  8961 D AndroidRuntime: Shutting down VM
+12-23 18:06:14.442  8961  8969 I AndroidRuntime: NOTE: attach of thread 'Binder:8961_1' failed
+12-23 18:08:14.505  9044  9044 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:08:14.595  9044  9044 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:08:14.599  9044  9044 D AndroidRuntime: Shutting down VM
+12-23 18:10:14.661  9130  9130 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:10:14.750  9130  9130 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:10:14.756  9130  9130 D AndroidRuntime: Shutting down VM
+12-23 18:12:14.853  9235  9235 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:12:14.943  9235  9235 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:12:14.946  9235  9235 D AndroidRuntime: Shutting down VM
+12-23 18:14:15.066  9325  9325 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:14:15.155  9325  9325 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:14:15.159  9325  9325 D AndroidRuntime: Shutting down VM
+12-23 18:16:15.281  9409  9409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:16:15.364  9409  9409 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:16:15.367  9409  9409 D AndroidRuntime: Shutting down VM
+12-23 18:18:15.473  9506  9506 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:18:15.590  9506  9506 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:18:15.596  9506  9506 D AndroidRuntime: Shutting down VM
+12-23 18:20:15.682  9601  9601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:20:15.781  9601  9601 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:20:15.788  9601  9601 D AndroidRuntime: Shutting down VM
+12-23 18:22:15.786  9691  9691 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:22:15.893  9691  9691 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:22:15.896  9691  9691 D AndroidRuntime: Shutting down VM
+12-23 18:24:15.968  9784  9784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:24:16.053  9784  9784 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:24:16.056  9784  9784 D AndroidRuntime: Shutting down VM
+12-23 18:26:16.193  9885  9885 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:26:16.310  9885  9885 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:26:16.314  9885  9885 D AndroidRuntime: Shutting down VM
+12-23 18:28:16.286  9977  9977 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:28:16.384  9977  9977 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:28:16.388  9977  9977 D AndroidRuntime: Shutting down VM
+12-23 18:30:16.557 10064 10064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:30:16.640 10064 10064 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:30:16.643 10064 10064 D AndroidRuntime: Shutting down VM
+12-23 18:32:11.722 10157 10157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:32:11.831 10157 10157 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:32:11.837 10157 10157 D AndroidRuntime: Shutting down VM
+12-23 18:34:11.844 10248 10248 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:34:12.017 10248 10248 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:34:12.022 10248 10248 D AndroidRuntime: Shutting down VM
+12-23 18:36:12.043 10336 10336 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:36:12.206 10336 10336 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:36:12.212 10336 10336 D AndroidRuntime: Shutting down VM
+12-23 18:38:12.194 10425 10425 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:38:12.306 10425 10425 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:38:12.311 10425 10425 D AndroidRuntime: Shutting down VM
+12-23 18:40:12.397 10511 10511 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:40:12.485 10511 10511 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:40:12.489 10511 10511 D AndroidRuntime: Shutting down VM
+12-23 18:42:12.575 10616 10616 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:42:12.660 10616 10616 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:42:12.664 10616 10616 D AndroidRuntime: Shutting down VM
+12-23 18:44:12.748 10703 10703 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:44:12.829 10703 10703 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:44:12.832 10703 10703 D AndroidRuntime: Shutting down VM
+12-23 18:46:12.993 10858 10858 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:46:13.116 10858 10858 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-23 18:46:13.121 10858 10858 D AndroidRuntime: Shutting down VM
+12-23 18:46:28.855 10884 10902 V python  : extracting main.pyc
+12-23 18:46:28.856 10884 10902 V python  : extracting sitecustomize.pyc
+12-23 18:46:28.873 10884 10902 V python  : extracting p4a_env_vars.txt
+12-23 18:46:28.938 10884 10902 V python  : extracting _python_bundle/
+12-23 18:46:28.939 10884 10902 V python  : extracting _python_bundle/modules/
+12-23 18:46:28.940 10884 10902 V python  : extracting _python_bundle/modules/_asyncio.cpython-314-i686-linux-android.so
+12-23 18:46:28.993 10884 10902 V python  : extracting _python_bundle/modules/_bisect.cpython-314-i686-linux-android.so
+12-23 18:46:29.017 10884 10902 V python  : extracting _python_bundle/modules/_blake2.cpython-314-i686-linux-android.so
+12-23 18:46:29.044 10884 10902 V python  : extracting _python_bundle/modules/_codecs_cn.cpython-314-i686-linux-android.so
+12-23 18:46:29.107 10884 10902 V python  : extracting _python_bundle/modules/_codecs_hk.cpython-314-i686-linux-android.so
+12-23 18:46:29.127 10884 10902 V python  : extracting _python_bundle/modules/_codecs_iso2022.cpython-314-i686-linux-android.so
+12-23 18:46:29.132 10884 10902 V python  : extracting _python_bundle/modules/_codecs_jp.cpython-314-i686-linux-android.so
+12-23 18:46:29.165 10884 10902 V python  : extracting _python_bundle/modules/_codecs_kr.cpython-314-i686-linux-android.so
+12-23 18:46:29.189 10884 10902 V python  : extracting _python_bundle/modules/_codecs_tw.cpython-314-i686-linux-android.so
+12-23 18:46:29.204 10884 10902 V python  : extracting _python_bundle/modules/_csv.cpython-314-i686-linux-android.so
+12-23 18:46:29.207 10884 10902 V python  : extracting _python_bundle/modules/_ctypes.cpython-314-i686-linux-android.so
+12-23 18:46:29.219 10884 10902 V python  : extracting _python_bundle/modules/_ctypes_test.cpython-314-i686-linux-android.so
+12-23 18:46:29.227 10884 10902 V python  : extracting _python_bundle/modules/_decimal.cpython-314-i686-linux-android.so
+12-23 18:46:29.257 10884 10902 V python  : extracting _python_bundle/modules/_elementtree.cpython-314-i686-linux-android.so
+12-23 18:46:29.262 10884 10902 V python  : extracting _python_bundle/modules/_hashlib.cpython-314-i686-linux-android.so
+12-23 18:46:29.266 10884 10902 V python  : extracting _python_bundle/modules/_heapq.cpython-314-i686-linux-android.so
+12-23 18:46:29.268 10884 10902 V python  : extracting _python_bundle/modules/_hmac.cpython-314-i686-linux-android.so
+12-23 18:46:29.284 10884 10902 V python  : extracting _python_bundle/modules/_interpchannels.cpython-314-i686-linux-android.so
+12-23 18:46:29.287 10884 10902 V python  : extracting _python_bundle/modules/_interpqueues.cpython-314-i686-linux-android.so
+12-23 18:46:29.289 10884 10902 V python  : extracting _python_bundle/modules/_interpreters.cpython-314-i686-linux-android.so
+12-23 18:46:29.292 10884 10902 V python  : extracting _python_bundle/modules/_json.cpython-314-i686-linux-android.so
+12-23 18:46:29.295 10884 10902 V python  : extracting _python_bundle/modules/_lsprof.cpython-314-i686-linux-android.so
+12-23 18:46:29.297 10884 10902 V python  : extracting _python_bundle/modules/_md5.cpython-314-i686-linux-android.so
+12-23 18:46:29.299 10884 10902 V python  : extracting _python_bundle/modules/_multibytecodec.cpython-314-i686-linux-android.so
+12-23 18:46:29.301 10884 10902 V python  : extracting _python_bundle/modules/_pickle.cpython-314-i686-linux-android.so
+12-23 18:46:29.309 10884 10902 V python  : extracting _python_bundle/modules/_posixsubprocess.cpython-314-i686-linux-android.so
+12-23 18:46:29.314 10884 10902 V python  : extracting _python_bundle/modules/_queue.cpython-314-i686-linux-android.so
+12-23 18:46:29.315 10884 10902 V python  : extracting _python_bundle/modules/_random.cpython-314-i686-linux-android.so
+12-23 18:46:29.316 10884 10902 V python  : extracting _python_bundle/modules/_remote_debugging.cpython-314-i686-linux-android.so
+12-23 18:46:29.324 10884 10902 V python  : extracting _python_bundle/modules/_sha1.cpython-314-i686-linux-android.so
+12-23 18:46:29.326 10884 10902 V python  : extracting _python_bundle/modules/_sha2.cpython-314-i686-linux-android.so
+12-23 18:46:29.335 10884 10902 V python  : extracting _python_bundle/modules/_sha3.cpython-314-i686-linux-android.so
+12-23 18:46:29.340 10884 10902 V python  : extracting _python_bundle/modules/_socket.cpython-314-i686-linux-android.so
+12-23 18:46:29.349 10884 10902 V python  : extracting _python_bundle/modules/_sqlite3.cpython-314-i686-linux-android.so
+12-23 18:46:29.362 10884 10902 V python  : extracting _python_bundle/modules/_ssl.cpython-314-i686-linux-android.so
+12-23 18:46:29.377 10884 10902 V python  : extracting _python_bundle/modules/_statistics.cpython-314-i686-linux-android.so
+12-23 18:46:29.378 10884 10902 V python  : extracting _python_bundle/modules/_struct.cpython-314-i686-linux-android.so
+12-23 18:46:29.383 10884 10902 V python  : extracting _python_bundle/modules/_sysconfigdata__android_i686-linux-android.pyc
+12-23 18:46:29.391 10884 10902 V python  : extracting _python_bundle/modules/_testbuffer.cpython-314-i686-linux-android.so
+12-23 18:46:29.397 10884 10902 V python  : extracting _python_bundle/modules/_testcapi.cpython-314-i686-linux-android.so
+12-23 18:46:29.419 10884 10902 V python  : extracting _python_bundle/modules/_testclinic.cpython-314-i686-linux-android.so
+12-23 18:46:29.423 10884 10902 V python  : extracting _python_bundle/modules/_testclinic_limited.cpython-314-i686-linux-android.so
+12-23 18:46:29.426 10884 10902 V python  : extracting _python_bundle/modules/_testimportmultiple.cpython-314-i686-linux-android.so
+12-23 18:46:29.427 10884 10902 V python  : extracting _python_bundle/modules/_testinternalcapi.cpython-314-i686-linux-android.so
+12-23 18:46:29.433 10884 10902 V python  : extracting _python_bundle/modules/_testlimitedcapi.cpython-314-i686-linux-android.so
+12-23 18:46:29.444 10884 10902 V python  : extracting _python_bundle/modules/_testmultiphase.cpython-314-i686-linux-android.so
+12-23 18:46:29.446 10884 10902 V python  : extracting _python_bundle/modules/_testsinglephase.cpython-314-i686-linux-android.so
+12-23 18:46:29.447 10884 10902 V python  : extracting _python_bundle/modules/_xxtestfuzz.cpython-314-i686-linux-android.so
+12-23 18:46:29.448 10884 10902 V python  : extracting _python_bundle/modules/_zoneinfo.cpython-314-i686-linux-android.so
+12-23 18:46:29.452 10884 10902 V python  : extracting _python_bundle/modules/array.cpython-314-i686-linux-android.so
+12-23 18:46:29.456 10884 10902 V python  : extracting _python_bundle/modules/binascii.cpython-314-i686-linux-android.so
+12-23 18:46:29.542 10884 10902 V python  : extracting _python_bundle/modules/cmath.cpython-314-i686-linux-android.so
+12-23 18:46:29.547 10884 10902 V python  : extracting _python_bundle/modules/fcntl.cpython-314-i686-linux-android.so
+12-23 18:46:29.551 10884 10902 V python  : extracting _python_bundle/modules/grp.cpython-314-i686-linux-android.so
+12-23 18:46:29.553 10884 10902 V python  : extracting _python_bundle/modules/math.cpython-314-i686-linux-android.so
+12-23 18:46:29.559 10884 10902 V python  : extracting _python_bundle/modules/mmap.cpython-314-i686-linux-android.so
+12-23 18:46:29.562 10884 10902 V python  : extracting _python_bundle/modules/pyexpat.cpython-314-i686-linux-android.so
+12-23 18:46:29.585 10884 10902 V python  : extracting _python_bundle/modules/resource.cpython-314-i686-linux-android.so
+12-23 18:46:29.587 10884 10902 V python  : extracting _python_bundle/modules/select.cpython-314-i686-linux-android.so
+12-23 18:46:29.589 10884 10902 V python  : extracting _python_bundle/modules/syslog.cpython-314-i686-linux-android.so
+12-23 18:46:29.590 10884 10902 V python  : extracting _python_bundle/modules/termios.cpython-314-i686-linux-android.so
+12-23 18:46:29.592 10884 10902 V python  : extracting _python_bundle/modules/unicodedata.cpython-314-i686-linux-android.so
+12-23 18:46:29.641 10884 10902 V python  : extracting _python_bundle/modules/xxlimited.cpython-314-i686-linux-android.so
+12-23 18:46:29.643 10884 10902 V python  : extracting _python_bundle/modules/xxlimited_35.cpython-314-i686-linux-android.so
+12-23 18:46:29.647 10884 10902 V python  : extracting _python_bundle/modules/xxsubtype.cpython-314-i686-linux-android.so
+12-23 18:46:29.649 10884 10902 V python  : extracting _python_bundle/modules/zlib.cpython-314-i686-linux-android.so
+12-23 18:46:29.654 10884 10902 V python  : extracting _python_bundle/site-packages/
+12-23 18:46:29.655 10884 10902 V python  : extracting _python_bundle/site-packages/650fdafa2468af73c11f__mypyc.so
+12-23 18:46:29.871 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/
+12-23 18:46:29.872 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/AUTHORS
+12-23 18:46:29.875 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/LICENSE
+12-23 18:46:29.877 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/METADATA
+12-23 18:46:29.879 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/RECORD
+12-23 18:46:29.885 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/WHEEL
+12-23 18:46:29.886 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/dependency_links.txt
+12-23 18:46:29.886 10884 10902 V python  : extracting _python_bundle/site-packages/Kivy-2.3.1.dist-info/top_level.txt
+12-23 18:46:29.887 10884 10902 V python  : extracting _python_bundle/site-packages/_distutils_hack/
+12-23 18:46:29.887 10884 10902 V python  : extracting _python_bundle/site-packages/_distutils_hack/__init__.pyc
+12-23 18:46:29.889 10884 10902 V python  : extracting _python_bundle/site-packages/_distutils_hack/override.pyc
+12-23 18:46:29.890 10884 10902 V python  : extracting _python_bundle/site-packages/android-1.0.dist-info/
+12-23 18:46:29.890 10884 10902 V python  : extracting _python_bundle/site-packages/android-1.0.dist-info/METADATA
+12-23 18:46:29.891 10884 10902 V python  : extracting _python_bundle/site-packages/android-1.0.dist-info/RECORD
+12-23 18:46:29.891 10884 10902 V python  : extracting _python_bundle/site-packages/android-1.0.dist-info/WHEEL
+12-23 18:46:29.892 10884 10902 V python  : extracting _python_bundle/site-packages/android-1.0.dist-info/top_level.txt
+12-23 18:46:29.893 10884 10902 V python  : extracting _python_bundle/site-packages/android/
+12-23 18:46:29.895 10884 10902 V python  : extracting _python_bundle/site-packages/android/__init__.pyc
+12-23 18:46:29.896 10884 10902 V python  : extracting _python_bundle/site-packages/android/_android.so
+12-23 18:46:29.912 10884 10902 V python  : extracting _python_bundle/site-packages/android/_android_billing.so
+12-23 18:46:29.934 10884 10902 V python  : extracting _python_bundle/site-packages/android/_android_sound.so
+12-23 18:46:29.979 10884 10902 V python  : extracting _python_bundle/site-packages/android/_ctypes_library_finder.pyc
+12-23 18:46:29.981 10884 10902 V python  : extracting _python_bundle/site-packages/android/activity.pyc
+12-23 18:46:29.986 10884 10902 V python  : extracting _python_bundle/site-packages/android/billing.pyc
+12-23 18:46:29.987 10884 10902 V python  : extracting _python_bundle/site-packages/android/broadcast.pyc
+12-23 18:46:29.989 10884 10902 V python  : extracting _python_bundle/site-packages/android/config.pyc
+12-23 18:46:29.990 10884 10902 V python  : extracting _python_bundle/site-packages/android/display_cutout.pyc
+12-23 18:46:29.993 10884 10902 V python  : extracting _python_bundle/site-packages/android/loadingscreen.pyc
+12-23 18:46:29.994 10884 10902 V python  : extracting _python_bundle/site-packages/android/mixer.pyc
+12-23 18:46:29.996 10884 10902 V python  : extracting _python_bundle/site-packages/android/permissions.pyc
+12-23 18:46:29.998 10884 10902 V python  : extracting _python_bundle/site-packages/android/runnable.pyc
+12-23 18:46:30.001 10884 10902 V python  : extracting _python_bundle/site-packages/android/storage.pyc
+12-23 18:46:30.003 10884 10902 V python  : extracting _python_bundle/site-packages/android/touch.pyc
+12-23 18:46:30.005 10884 10902 V python  : extracting _python_bundle/site-packages/bin/
+12-23 18:46:30.006 10884 10902 V python  : extracting _python_bundle/site-packages/bin/chardetect
+12-23 18:46:30.007 10884 10902 V python  : extracting _python_bundle/site-packages/bin/filetype
+12-23 18:46:30.009 10884 10902 V python  : extracting _python_bundle/site-packages/bin/idna
+12-23 18:46:30.015 10884 10902 V python  : extracting _python_bundle/site-packages/bin/normalizer
+12-23 18:46:30.026 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/
+12-23 18:46:30.027 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/INSTALLER
+12-23 18:46:30.029 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/METADATA
+12-23 18:46:30.032 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/RECORD
+12-23 18:46:30.033 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/REQUESTED
+12-23 18:46:30.033 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/WHEEL
+12-23 18:46:30.041 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/licenses/
+12-23 18:46:30.043 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/licenses/LICENSE
+12-23 18:46:30.044 10884 10902 V python  : extracting _python_bundle/site-packages/certifi-2026.11.20.dist-info/top_level.txt
+12-23 18:46:30.045 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/
+12-23 18:46:30.045 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/__init__.pyc
+12-23 18:46:30.046 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/__main__.pyc
+12-23 18:46:30.047 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/cacert.pem
+12-23 18:46:30.082 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/core.pyc
+12-23 18:46:30.083 10884 10902 V python  : extracting _python_bundle/site-packages/certifi/py.typed
+12-23 18:46:30.083 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/
+12-23 18:46:30.085 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/INSTALLER
+12-23 18:46:30.085 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/METADATA
+12-23 18:46:30.088 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/RECORD
+12-23 18:46:30.095 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/REQUESTED
+12-23 18:46:30.096 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/WHEEL
+12-23 18:46:30.096 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/entry_points.txt
+12-23 18:46:30.097 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/licenses/
+12-23 18:46:30.097 10884 10902 V python  : extracting _python_bundle/site-packages/chardet-7.7.0.dist-info/licenses/LICENSE
+12-23 18:46:30.098 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/
+12-23 18:46:30.098 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/__init__.pyc
+12-23 18:46:30.099 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/__main__.pyc
+12-23 18:46:30.099 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/_kernel.pyc
+12-23 18:46:30.100 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/_kernel.so
+12-23 18:46:30.128 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/_utils.pyc
+12-23 18:46:30.130 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/_version.pyc
+12-23 18:46:30.131 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/cli.pyc
+12-23 18:46:30.134 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/detector.pyc
+12-23 18:46:30.135 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/enums.pyc
+12-23 18:46:30.136 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/equivalences.pyc
+12-23 18:46:30.137 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/evaluation.pyc
+12-23 18:46:30.138 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/
+12-23 18:46:30.139 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/__init__.pyc
+12-23 18:46:30.146 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/__init__.so
+12-23 18:46:30.149 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/_format.pyc
+12-23 18:46:30.152 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/_format.so
+12-23 18:46:30.153 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/confusion.bin
+12-23 18:46:30.154 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/idf.bin
+12-23 18:46:30.166 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/langnorm.bin
+12-23 18:46:30.168 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/models.bin
+12-23 18:46:30.289 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/rowmax.bin
+12-23 18:46:30.292 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/models/training_metadata.yaml
+12-23 18:46:30.293 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/output_names.pyc
+12-23 18:46:30.294 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/
+12-23 18:46:30.294 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/__init__.pyc
+12-23 18:46:30.295 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/ascii.pyc
+12-23 18:46:30.296 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/ascii.so
+12-23 18:46:30.298 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/binary.pyc
+12-23 18:46:30.299 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/bom.pyc
+12-23 18:46:30.300 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/confusion.pyc
+12-23 18:46:30.304 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/confusion.so
+12-23 18:46:30.305 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/escape.pyc
+12-23 18:46:30.307 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/escape.so
+12-23 18:46:30.308 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/language.pyc
+12-23 18:46:30.309 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/language.so
+12-23 18:46:30.310 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/magic.pyc
+12-23 18:46:30.311 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/magic.so
+12-23 18:46:30.312 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/markup.pyc
+12-23 18:46:30.314 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/markup.so
+12-23 18:46:30.315 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/orchestrator.pyc
+12-23 18:46:30.317 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/orchestrator.so
+12-23 18:46:30.319 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/postprocess.pyc
+12-23 18:46:30.321 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/postprocess.so
+12-23 18:46:30.322 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/statistical.pyc
+12-23 18:46:30.324 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/statistical.so
+12-23 18:46:30.325 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/structural.pyc
+12-23 18:46:30.326 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/structural.so
+12-23 18:46:30.328 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/utf1632.pyc
+12-23 18:46:30.329 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/utf1632.so
+12-23 18:46:30.330 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/utf8.pyc
+12-23 18:46:30.331 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/utf8.so
+12-23 18:46:30.331 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/validity.pyc
+12-23 18:46:30.332 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/pipeline/validity.so
+12-23 18:46:30.333 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/py.typed
+12-23 18:46:30.334 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/registry.pyc
+12-23 18:46:30.337 10884 10902 V python  : extracting _python_bundle/site-packages/chardet/universaldetector.pyc
+12-23 18:46:30.337 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/
+12-23 18:46:30.337 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/INSTALLER
+12-23 18:46:30.338 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/METADATA
+12-23 18:46:30.341 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/RECORD
+12-23 18:46:30.341 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/REQUESTED
+12-23 18:46:30.342 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/WHEEL
+12-23 18:46:30.342 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/direct_url.json
+12-23 18:46:30.343 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/entry_points.txt
+12-23 18:46:30.343 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/licenses/
+12-23 18:46:30.344 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/licenses/LICENSE
+12-23 18:46:30.345 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer-3.5.3.dist-info/top_level.txt
+12-23 18:46:30.345 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/
+12-23 18:46:30.345 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/__init__.pyc
+12-23 18:46:30.346 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/__main__.pyc
+12-23 18:46:30.346 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/api.pyc
+12-23 18:46:30.348 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/cd.pyc
+12-23 18:46:30.350 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/cli/
+12-23 18:46:30.351 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/cli/__init__.pyc
+12-23 18:46:30.351 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/cli/__main__.pyc
+12-23 18:46:30.353 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/constant.pyc
+12-23 18:46:30.360 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/legacy.pyc
+12-23 18:46:30.361 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/md.pyc
+12-23 18:46:30.363 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/models.pyc
+12-23 18:46:30.369 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/py.typed
+12-23 18:46:30.369 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/utils.pyc
+12-23 18:46:30.372 10884 10902 V python  : extracting _python_bundle/site-packages/charset_normalizer/version.pyc
+12-23 18:46:30.373 10884 10902 V python  : extracting _python_bundle/site-packages/distutils-precedence.pth
+12-23 18:46:30.375 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/
+12-23 18:46:30.376 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/INSTALLER
+12-23 18:46:30.377 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/LICENSE
+12-23 18:46:30.377 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/METADATA
+12-23 18:46:30.378 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/RECORD
+12-23 18:46:30.380 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/REQUESTED
+12-23 18:46:30.380 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/WHEEL
+12-23 18:46:30.381 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/entry_points.txt
+12-23 18:46:30.382 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/top_level.txt
+12-23 18:46:30.384 10884 10902 V python  : extracting _python_bundle/site-packages/filetype-1.2.0.dist-info/zip-safe
+12-23 18:46:30.385 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/
+12-23 18:46:30.386 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/__init__.pyc
+12-23 18:46:30.388 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/__main__.pyc
+12-23 18:46:30.389 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/filetype.pyc
+12-23 18:46:30.390 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/helpers.pyc
+12-23 18:46:30.391 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/match.pyc
+12-23 18:46:30.391 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/
+12-23 18:46:30.391 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/__init__.pyc
+12-23 18:46:30.392 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/application.pyc
+12-23 18:46:30.393 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/archive.pyc
+12-23 18:46:30.396 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/audio.pyc
+12-23 18:46:30.397 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/base.pyc
+12-23 18:46:30.397 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/document.pyc
+12-23 18:46:30.398 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/font.pyc
+12-23 18:46:30.400 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/image.pyc
+12-23 18:46:30.401 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/isobmff.pyc
+12-23 18:46:30.402 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/types/video.pyc
+12-23 18:46:30.403 10884 10902 V python  : extracting _python_bundle/site-packages/filetype/utils.pyc
+12-23 18:46:30.404 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/
+12-23 18:46:30.404 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/INSTALLER
+12-23 18:46:30.404 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/METADATA
+12-23 18:46:30.406 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/RECORD
+12-23 18:46:30.407 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/REQUESTED
+12-23 18:46:30.407 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/WHEEL
+12-23 18:46:30.407 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/entry_points.txt
+12-23 18:46:30.408 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/licenses/
+12-23 18:46:30.408 10884 10902 V python  : extracting _python_bundle/site-packages/idna-3.22.dist-info/licenses/LICENSE.md
+12-23 18:46:30.409 10884 10902 V python  : extracting _python_bundle/site-packages/idna/
+12-23 18:46:30.409 10884 10902 V python  : extracting _python_bundle/site-packages/idna/__init__.pyc
+12-23 18:46:30.410 10884 10902 V python  : extracting _python_bundle/site-packages/idna/__main__.pyc
+12-23 18:46:30.410 10884 10902 V python  : extracting _python_bundle/site-packages/idna/cli.pyc
+12-23 18:46:30.411 10884 10902 V python  : extracting _python_bundle/site-packages/idna/codec.pyc
+12-23 18:46:30.412 10884 10902 V python  : extracting _python_bundle/site-packages/idna/compat.pyc
+12-23 18:46:30.413 10884 10902 V python  : extracting _python_bundle/site-packages/idna/core.pyc
+12-23 18:46:30.415 10884 10902 V python  : extracting _python_bundle/site-packages/idna/idnadata.pyc
+12-23 18:46:30.418 10884 10902 V python  : extracting _python_bundle/site-packages/idna/intranges.pyc
+12-23 18:46:30.419 10884 10902 V python  : extracting _python_bundle/site-packages/idna/package_data.pyc
+12-23 18:46:30.419 10884 10902 V python  : extracting _python_bundle/site-packages/idna/py.typed
+12-23 18:46:30.419 10884 10902 V python  : extracting _python_bundle/site-packages/idna/uts46data.pyc
+12-23 18:46:30.426 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/
+12-23 18:46:30.426 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/__init__.pyc
+12-23 18:46:30.427 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/env.pyc
+12-23 18:46:30.428 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/jnius.so
+12-23 18:46:30.471 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/reflect.pyc
+12-23 18:46:30.475 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/signatures.pyc
+12-23 18:46:30.475 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/src/org/
+12-23 18:46:30.476 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/src/org/jnius/
+12-23 18:46:30.477 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/src/org/jnius/NativeInvocationHandler.class
+12-23 18:46:30.477 10884 10902 V python  : extracting _python_bundle/site-packages/jnius/src/org/jnius/NativeInvocationHandler.java
+12-23 18:46:30.478 10884 10902 V python  : extracting _python_bundle/site-packages/jnius_config.pyc
+12-23 18:46:30.478 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/
+12-23 18:46:30.479 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/__init__.pyc
+12-23 18:46:30.481 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/_clock.so
+12-23 18:46:30.497 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/_event.so
+12-23 18:46:30.515 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/_metrics.so
+12-23 18:46:30.519 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/_version.pyc
+12-23 18:46:30.519 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/animation.pyc
+12-23 18:46:30.522 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/app.pyc
+12-23 18:46:30.525 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/atlas.pyc
+12-23 18:46:30.526 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/base.pyc
+12-23 18:46:30.529 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/cache.pyc
+12-23 18:46:30.531 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/clock.pyc
+12-23 18:46:30.533 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/compat.pyc
+12-23 18:46:30.534 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/config.pyc
+12-23 18:46:30.536 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/context.pyc
+12-23 18:46:30.537 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/
+12-23 18:46:30.537 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/__init__.pyc
+12-23 18:46:30.538 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/
+12-23 18:46:30.539 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/__init__.pyc
+12-23 18:46:30.539 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_android.pyc
+12-23 18:46:30.541 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_avplayer.pyc
+12-23 18:46:30.544 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_ffpyplayer.pyc
+12-23 18:46:30.546 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_gstplayer.pyc
+12-23 18:46:30.547 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_pygame.pyc
+12-23 18:46:30.548 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/audio/audio_sdl2.so
+12-23 18:46:30.557 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/
+12-23 18:46:30.557 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/__init__.pyc
+12-23 18:46:30.560 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/camera_android.pyc
+12-23 18:46:30.562 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/camera_gi.pyc
+12-23 18:46:30.564 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/camera_opencv.pyc
+12-23 18:46:30.566 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/camera/camera_picamera.pyc
+12-23 18:46:30.567 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/
+12-23 18:46:30.568 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/__init__.pyc
+12-23 18:46:30.569 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/_clipboard_ext.pyc
+12-23 18:46:30.570 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/_clipboard_sdl2.so
+12-23 18:46:30.575 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_android.pyc
+12-23 18:46:30.576 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_dbusklipper.pyc
+12-23 18:46:30.578 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_dummy.pyc
+12-23 18:46:30.578 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_gtk3.pyc
+12-23 18:46:30.579 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_nspaste.pyc
+12-23 18:46:30.580 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_pygame.pyc
+12-23 18:46:30.581 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_sdl2.pyc
+12-23 18:46:30.582 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_winctypes.pyc
+12-23 18:46:30.583 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_xclip.pyc
+12-23 18:46:30.585 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/clipboard/clipboard_xsel.pyc
+12-23 18:46:30.585 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/gl/
+12-23 18:46:30.586 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/gl/__init__.pyc
+12-23 18:46:30.587 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/
+12-23 18:46:30.587 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/__init__.pyc
+12-23 18:46:30.590 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/_img_sdl2.so
+12-23 18:46:30.598 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_dds.pyc
+12-23 18:46:30.599 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_ffpyplayer.pyc
+12-23 18:46:30.600 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_pil.pyc
+12-23 18:46:30.601 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_pygame.pyc
+12-23 18:46:30.604 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_sdl2.pyc
+12-23 18:46:30.605 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/image/img_tex.pyc
+12-23 18:46:30.605 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/spelling/
+12-23 18:46:30.606 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/spelling/__init__.pyc
+12-23 18:46:30.606 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/spelling/spelling_enchant.pyc
+12-23 18:46:30.607 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/
+12-23 18:46:30.608 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/__init__.pyc
+12-23 18:46:30.612 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/_text_sdl2.so
+12-23 18:46:30.620 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/markup.pyc
+12-23 18:46:30.623 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/text_layout.so
+12-23 18:46:30.636 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/text_pango.pyc
+12-23 18:46:30.637 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/text_pil.pyc
+12-23 18:46:30.638 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/text_pygame.pyc
+12-23 18:46:30.639 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/text/text_sdl2.pyc
+12-23 18:46:30.642 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/
+12-23 18:46:30.642 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/__init__.pyc
+12-23 18:46:30.643 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/video_ffmpeg.pyc
+12-23 18:46:30.644 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/video_ffpyplayer.pyc
+12-23 18:46:30.648 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/video_gstplayer.pyc
+12-23 18:46:30.650 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/video/video_null.pyc
+12-23 18:46:30.650 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/
+12-23 18:46:30.651 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/__init__.pyc
+12-23 18:46:30.656 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/_window_sdl2.so
+12-23 18:46:30.672 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/window_egl_rpi.pyc
+12-23 18:46:30.673 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/window_info.so
+12-23 18:46:30.675 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/window_pygame.pyc
+12-23 18:46:30.677 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/core/window/window_sdl2.pyc
+12-23 18:46:30.682 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/
+12-23 18:46:30.682 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/
+12-23 18:46:30.683 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/DejaVuSans.ttf
+12-23 18:46:30.746 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/Roboto-Bold.ttf
+12-23 18:46:30.763 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/Roboto-BoldItalic.ttf
+12-23 18:46:30.781 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/Roboto-Italic.ttf
+12-23 18:46:30.796 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/Roboto-Regular.ttf
+12-23 18:46:30.811 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/fonts/RobotoMono-Regular.ttf
+12-23 18:46:30.822 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/
+12-23 18:46:30.823 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/default.fs
+12-23 18:46:30.824 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/default.png
+12-23 18:46:30.824 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/default.vs
+12-23 18:46:30.829 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/header.fs
+12-23 18:46:30.830 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/glsl/header.vs
+12-23 18:46:30.832 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/
+12-23 18:46:30.832 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/background.jpg
+12-23 18:46:30.834 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/cursor.png
+12-23 18:46:30.835 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/defaultshape.png
+12-23 18:46:30.838 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/defaulttheme-0.png
+12-23 18:46:30.848 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/defaulttheme.atlas
+12-23 18:46:30.849 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/image-loading.gif
+12-23 18:46:30.852 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/image-loading.zip
+12-23 18:46:30.853 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/images/testpattern.png
+12-23 18:46:30.854 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/
+12-23 18:46:30.854 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/azerty.json
+12-23 18:46:30.855 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/de.json
+12-23 18:46:30.856 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/de_CH.json
+12-23 18:46:30.856 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/en_US.json
+12-23 18:46:30.857 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/es_ES.json
+12-23 18:46:30.857 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/fr_CH.json
+12-23 18:46:30.858 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/qwerty.json
+12-23 18:46:30.859 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/keyboards/qwertz.json
+12-23 18:46:30.859 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/
+12-23 18:46:30.860 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-128.png
+12-23 18:46:30.861 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-16.png
+12-23 18:46:30.861 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-24.png
+12-23 18:46:30.862 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-256.png
+12-23 18:46:30.863 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-32.png
+12-23 18:46:30.864 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-48.png
+12-23 18:46:30.864 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-512.png
+12-23 18:46:30.867 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-64.ico
+12-23 18:46:30.868 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/logo/kivy-icon-64.png
+12-23 18:46:30.869 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/settings_kivy.json
+12-23 18:46:30.870 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/data/style.kv
+12-23 18:46:30.872 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/deps/
+12-23 18:46:30.872 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/deps/__init__.pyc
+12-23 18:46:30.873 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/
+12-23 18:46:30.873 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/__init__.pyc
+12-23 18:46:30.874 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/dampedscroll.pyc
+12-23 18:46:30.875 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/kinetic.pyc
+12-23 18:46:30.875 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/opacityscroll.pyc
+12-23 18:46:30.876 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/effects/scroll.pyc
+12-23 18:46:30.876 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/event.pyc
+12-23 18:46:30.877 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/eventmanager/
+12-23 18:46:30.877 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/eventmanager/__init__.pyc
+12-23 18:46:30.877 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/extras/
+12-23 18:46:30.878 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/extras/__init__.pyc
+12-23 18:46:30.878 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/extras/highlight.pyc
+12-23 18:46:30.879 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/factory.pyc
+12-23 18:46:30.880 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/factory_registers.pyc
+12-23 18:46:30.881 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/garden/
+12-23 18:46:30.881 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/garden/__init__.pyc
+12-23 18:46:30.882 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/geometry.pyc
+12-23 18:46:30.882 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/gesture.pyc
+12-23 18:46:30.884 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/
+12-23 18:46:30.884 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/__init__.pyc
+12-23 18:46:30.885 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/boxshadow.so
+12-23 18:46:30.900 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/buffer.so
+12-23 18:46:30.904 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl.so
+12-23 18:46:30.912 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/
+12-23 18:46:30.913 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/__init__.pyc
+12-23 18:46:30.913 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/cgl_debug.so
+12-23 18:46:30.925 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/cgl_gl.so
+12-23 18:46:30.929 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/cgl_glew.so
+12-23 18:46:30.932 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/cgl_mock.so
+12-23 18:46:30.935 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/cgl_backend/cgl_sdl2.so
+12-23 18:46:30.938 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/compiler.so
+12-23 18:46:30.945 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/context.so
+12-23 18:46:30.956 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/context_instructions.so
+12-23 18:46:30.977 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/fbo.so
+12-23 18:46:30.989 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/gl_instructions.so
+12-23 18:46:30.996 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/instructions.so
+12-23 18:46:31.010 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/opengl.so
+12-23 18:46:31.030 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/opengl_utils.so
+12-23 18:46:31.038 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/scissor_instructions.so
+12-23 18:46:31.046 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/shader.so
+12-23 18:46:31.058 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/stencil_instructions.so
+12-23 18:46:31.069 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/svg.so
+12-23 18:46:31.101 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/tesselator.so
+12-23 18:46:31.118 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/texture.so
+12-23 18:46:31.142 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/transformation.so
+12-23 18:46:31.151 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/vbo.so
+12-23 18:46:31.158 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/vertex.so
+12-23 18:46:31.162 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/graphics/vertex_instructions.so
+12-23 18:46:31.205 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/
+12-23 18:46:31.206 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/__init__.pyc
+12-23 18:46:31.206 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/factory.pyc
+12-23 18:46:31.207 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/motionevent.pyc
+12-23 18:46:31.208 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/
+12-23 18:46:31.209 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/__init__.pyc
+12-23 18:46:31.209 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/calibration.pyc
+12-23 18:46:31.210 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/dejitter.pyc
+12-23 18:46:31.211 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/doubletap.pyc
+12-23 18:46:31.211 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/ignorelist.pyc
+12-23 18:46:31.212 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/retaintouch.pyc
+12-23 18:46:31.214 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/postproc/tripletap.pyc
+12-23 18:46:31.214 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/provider.pyc
+12-23 18:46:31.215 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/
+12-23 18:46:31.215 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/__init__.pyc
+12-23 18:46:31.216 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/androidjoystick.pyc
+12-23 18:46:31.217 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/leapfinger.pyc
+12-23 18:46:31.218 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/linuxwacom.pyc
+12-23 18:46:31.220 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/mouse.pyc
+12-23 18:46:31.221 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/providers/tuio.pyc
+12-23 18:46:31.222 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/recorder.pyc
+12-23 18:46:31.224 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/input/shape.pyc
+12-23 18:46:31.224 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/interactive.pyc
+12-23 18:46:31.226 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lang/
+12-23 18:46:31.226 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lang/__init__.pyc
+12-23 18:46:31.227 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lang/builder.pyc
+12-23 18:46:31.230 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lang/parser.pyc
+12-23 18:46:31.234 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/
+12-23 18:46:31.235 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/__init__.pyc
+12-23 18:46:31.235 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/ddsfile.pyc
+12-23 18:46:31.237 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/gstplayer/
+12-23 18:46:31.237 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/gstplayer/__init__.pyc
+12-23 18:46:31.238 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/mtdev.pyc
+12-23 18:46:31.240 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/vidcore_lite/
+12-23 18:46:31.240 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/lib/vidcore_lite/__init__.pyc
+12-23 18:46:31.242 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/loader.pyc
+12-23 18:46:31.244 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/logger.pyc
+12-23 18:46:31.246 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/metrics.pyc
+12-23 18:46:31.247 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/
+12-23 18:46:31.247 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/__init__.pyc
+12-23 18:46:31.249 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/_webdebugger.pyc
+12-23 18:46:31.261 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/console.pyc
+12-23 18:46:31.264 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/cursor.pyc
+12-23 18:46:31.265 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/inspector.pyc
+12-23 18:46:31.268 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/joycursor.pyc
+12-23 18:46:31.269 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/keybinding.pyc
+12-23 18:46:31.270 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/monitor.pyc
+12-23 18:46:31.271 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/recorder.pyc
+12-23 18:46:31.272 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/screen.pyc
+12-23 18:46:31.273 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/showborder.pyc
+12-23 18:46:31.273 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/touchring.pyc
+12-23 18:46:31.274 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/modules/webdebugger.pyc
+12-23 18:46:31.275 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/multistroke.pyc
+12-23 18:46:31.278 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/network/
+12-23 18:46:31.279 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/network/__init__.pyc
+12-23 18:46:31.280 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/network/urlrequest.pyc
+12-23 18:46:31.282 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/parser.pyc
+12-23 18:46:31.283 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/properties.so
+12-23 18:46:31.314 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/resources.pyc
+12-23 18:46:31.316 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/setupconfig.pyc
+12-23 18:46:31.316 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/storage/
+12-23 18:46:31.317 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/storage/__init__.pyc
+12-23 18:46:31.318 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/storage/dictstore.pyc
+12-23 18:46:31.318 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/storage/jsonstore.pyc
+12-23 18:46:31.319 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/storage/redisstore.pyc
+12-23 18:46:31.320 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/support.pyc
+12-23 18:46:31.321 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/
+12-23 18:46:31.322 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/__init__.pyc
+12-23 18:46:31.322 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/benchmark.pyc
+12-23 18:46:31.324 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/changelog_parser.pyc
+12-23 18:46:31.325 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/coverage.pyc
+12-23 18:46:31.325 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/gallery.pyc
+12-23 18:46:31.327 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/generate-icons.pyc
+12-23 18:46:31.328 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/gles_compat/
+12-23 18:46:31.328 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/gles_compat/subset_gles.pyc
+12-23 18:46:31.329 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/
+12-23 18:46:31.330 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/__init__.pyc
+12-23 18:46:31.330 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/kivy-mode.el
+12-23 18:46:31.333 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/kivy.json-tmlanguage
+12-23 18:46:31.334 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/kivy.tmLanguage
+12-23 18:46:31.335 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/highlight/kivy.vim
+12-23 18:46:31.338 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/image-testsuite/
+12-23 18:46:31.338 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/image-testsuite/README.md
+12-23 18:46:31.340 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/image-testsuite/gimp28-testsuite.pyc
+12-23 18:46:31.342 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/image-testsuite/imagemagick-testsuite.sh
+12-23 18:46:31.343 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/kviewer.pyc
+12-23 18:46:31.344 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/
+12-23 18:46:31.344 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/__init__.pyc
+12-23 18:46:31.345 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/cython_cfg.pyc
+12-23 18:46:31.345 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/factory.pyc
+12-23 18:46:31.346 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/pyinstaller_hooks/
+12-23 18:46:31.347 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/pyinstaller_hooks/__init__.pyc
+12-23 18:46:31.348 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/pyinstaller_hooks/__main__.pyc
+12-23 18:46:31.348 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/pyinstaller_hooks/hook-kivy.pyc
+12-23 18:46:31.349 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/packaging/pyinstaller_hooks/pyi_rth_kivy.pyc
+12-23 18:46:31.349 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/pep8checker/
+12-23 18:46:31.349 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/pep8checker/pep8.pyc
+12-23 18:46:31.355 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/pep8checker/pep8kivy.pyc
+12-23 18:46:31.356 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/pep8checker/pre-commit.githook
+12-23 18:46:31.357 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/precommit_hooks/
+12-23 18:46:31.357 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/precommit_hooks/pre-commit-config.yaml
+12-23 18:46:31.358 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/report.pyc
+12-23 18:46:31.359 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/stub-gl-debug.pyc
+12-23 18:46:31.360 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/texturecompress.pyc
+12-23 18:46:31.361 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/
+12-23 18:46:31.362 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/
+12-23 18:46:31.362 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_bar.png
+12-23 18:46:31.364 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_group.png
+12-23 18:46:31.365 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_group_disabled.png
+12-23 18:46:31.365 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_group_down.png
+12-23 18:46:31.365 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_item.png
+12-23 18:46:31.366 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_item_down.png
+12-23 18:46:31.366 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/action_view.png
+12-23 18:46:31.366 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/audio-volume-high.png
+12-23 18:46:31.367 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/audio-volume-low.png
+12-23 18:46:31.368 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/audio-volume-medium.png
+12-23 18:46:31.369 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/audio-volume-muted.png
+12-23 18:46:31.370 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/bubble.png
+12-23 18:46:31.370 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/bubble_arrow.png
+12-23 18:46:31.371 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/bubble_btn.png
+12-23 18:46:31.373 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/bubble_btn_pressed.png
+12-23 18:46:31.373 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/button.png
+12-23 18:46:31.373 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/button_disabled.png
+12-23 18:46:31.374 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/button_disabled_pressed.png
+12-23 18:46:31.374 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/button_pressed.png
+12-23 18:46:31.374 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_disabled_off.png
+12-23 18:46:31.375 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_disabled_on.png
+12-23 18:46:31.375 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_off.png
+12-23 18:46:31.376 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_on.png
+12-23 18:46:31.376 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_radio_disabled_off.png
+12-23 18:46:31.377 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_radio_disabled_on.png
+12-23 18:46:31.377 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_radio_off.png
+12-23 18:46:31.378 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/checkbox_radio_on.png
+12-23 18:46:31.378 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/close.png
+12-23 18:46:31.378 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/filechooser_file.png
+12-23 18:46:31.379 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/filechooser_folder.png
+12-23 18:46:31.380 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/filechooser_selected.png
+12-23 18:46:31.381 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/image-missing.png
+12-23 18:46:31.382 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/media-playback-pause.png
+12-23 18:46:31.382 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/media-playback-start.png
+12-23 18:46:31.383 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/media-playback-stop.png
+12-23 18:46:31.383 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/modalview-background.png
+12-23 18:46:31.383 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/overflow.png
+12-23 18:46:31.384 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/player-background.png
+12-23 18:46:31.384 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/player-play-overlay.png
+12-23 18:46:31.386 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/previous_normal.png
+12-23 18:46:31.386 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/progressbar.png
+12-23 18:46:31.387 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/progressbar_background.png
+12-23 18:46:31.387 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/ring.png
+12-23 18:46:31.388 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/selector_left.png
+12-23 18:46:31.389 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/selector_middle.png
+12-23 18:46:31.389 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/selector_right.png
+12-23 18:46:31.390 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/separator.png
+12-23 18:46:31.390 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/slider_cursor.png
+12-23 18:46:31.391 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/slider_cursor_disabled.png
+12-23 18:46:31.392 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/sliderh_background.png
+12-23 18:46:31.392 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/sliderh_background_disabled.png
+12-23 18:46:31.393 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/sliderv_background.png
+12-23 18:46:31.393 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/sliderv_background_disabled.png
+12-23 18:46:31.393 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/spinner.png
+12-23 18:46:31.394 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/spinner_disabled.png
+12-23 18:46:31.394 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/spinner_pressed.png
+12-23 18:46:31.394 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter.png
+12-23 18:46:31.394 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_disabled.png
+12-23 18:46:31.395 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_disabled_down.png
+12-23 18:46:31.396 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_disabled_down_h.png
+12-23 18:46:31.396 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_disabled_h.png
+12-23 18:46:31.396 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_down.png
+12-23 18:46:31.396 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_down_h.png
+12-23 18:46:31.397 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_grip.png
+12-23 18:46:31.397 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_grip_h.png
+12-23 18:46:31.398 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/splitter_h.png
+12-23 18:46:31.398 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/switch-background.png
+12-23 18:46:31.399 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/switch-background_disabled.png
+12-23 18:46:31.399 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/switch-button.png
+12-23 18:46:31.399 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/switch-button_disabled.png
+12-23 18:46:31.400 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab.png
+12-23 18:46:31.401 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab_btn.png
+12-23 18:46:31.401 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab_btn_disabled.png
+12-23 18:46:31.402 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab_btn_disabled_pressed.png
+12-23 18:46:31.402 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab_btn_pressed.png
+12-23 18:46:31.403 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tab_disabled.png
+12-23 18:46:31.403 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/textinput.png
+12-23 18:46:31.404 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/textinput_active.png
+12-23 18:46:31.404 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/textinput_disabled.png
+12-23 18:46:31.405 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/textinput_disabled_active.png
+12-23 18:46:31.406 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tree_closed.png
+12-23 18:46:31.406 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/tree_opened.png
+12-23 18:46:31.407 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_background.png
+12-23 18:46:31.408 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_disabled_background.png
+12-23 18:46:31.408 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_disabled_key_down.png
+12-23 18:46:31.409 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_disabled_key_normal.png
+12-23 18:46:31.409 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_key_down.png
+12-23 18:46:31.410 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/tools/theming/defaulttheme/vkeyboard_key_normal.png
+12-23 18:46:31.411 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/
+12-23 18:46:31.411 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/__init__.pyc
+12-23 18:46:31.412 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/accordion.pyc
+12-23 18:46:31.413 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/actionbar.pyc
+12-23 18:46:31.415 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/anchorlayout.pyc
+12-23 18:46:31.416 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/
+12-23 18:46:31.417 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/__init__.pyc
+12-23 18:46:31.417 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/button.pyc
+12-23 18:46:31.418 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/codenavigation.pyc
+12-23 18:46:31.419 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/compoundselection.pyc
+12-23 18:46:31.420 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/cover.pyc
+12-23 18:46:31.421 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/drag.pyc
+12-23 18:46:31.422 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/emacs.pyc
+12-23 18:46:31.423 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/focus.pyc
+12-23 18:46:31.424 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/knspace.pyc
+12-23 18:46:31.425 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/togglebutton.pyc
+12-23 18:46:31.426 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/behaviors/touchripple.pyc
+12-23 18:46:31.427 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/boxlayout.pyc
+12-23 18:46:31.429 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/bubble.pyc
+12-23 18:46:31.431 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/button.pyc
+12-23 18:46:31.432 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/camera.pyc
+12-23 18:46:31.432 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/carousel.pyc
+12-23 18:46:31.434 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/checkbox.pyc
+12-23 18:46:31.435 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/codeinput.pyc
+12-23 18:46:31.436 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/colorpicker.pyc
+12-23 18:46:31.439 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/dropdown.pyc
+12-23 18:46:31.442 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/effectwidget.pyc
+12-23 18:46:31.443 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/filechooser.pyc
+12-23 18:46:31.447 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/floatlayout.pyc
+12-23 18:46:31.448 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/gesturesurface.pyc
+12-23 18:46:31.450 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/gridlayout.pyc
+12-23 18:46:31.451 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/image.pyc
+12-23 18:46:31.455 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/label.pyc
+12-23 18:46:31.457 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/layout.pyc
+12-23 18:46:31.458 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/modalview.pyc
+12-23 18:46:31.460 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/pagelayout.pyc
+12-23 18:46:31.461 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/popup.pyc
+12-23 18:46:31.462 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/progressbar.pyc
+12-23 18:46:31.463 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleboxlayout.pyc
+12-23 18:46:31.465 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recyclegridlayout.pyc
+12-23 18:46:31.466 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recyclelayout.pyc
+12-23 18:46:31.467 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleview/
+12-23 18:46:31.467 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleview/__init__.pyc
+12-23 18:46:31.469 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleview/datamodel.pyc
+12-23 18:46:31.470 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleview/layout.pyc
+12-23 18:46:31.471 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/recycleview/views.pyc
+12-23 18:46:31.472 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/relativelayout.pyc
+12-23 18:46:31.474 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/rst.pyc
+12-23 18:46:31.477 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/sandbox.pyc
+12-23 18:46:31.479 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/scatter.pyc
+12-23 18:46:31.481 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/scatterlayout.pyc
+12-23 18:46:31.481 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/screenmanager.pyc
+12-23 18:46:31.484 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/scrollview.pyc
+12-23 18:46:31.487 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/settings.pyc
+12-23 18:46:31.490 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/slider.pyc
+12-23 18:46:31.491 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/spinner.pyc
+12-23 18:46:31.492 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/splitter.pyc
+12-23 18:46:31.493 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/stacklayout.pyc
+12-23 18:46:31.494 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/stencilview.pyc
+12-23 18:46:31.494 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/switch.pyc
+12-23 18:46:31.495 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/tabbedpanel.pyc
+12-23 18:46:31.497 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/textinput.pyc
+12-23 18:46:31.505 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/togglebutton.pyc
+12-23 18:46:31.505 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/treeview.pyc
+12-23 18:46:31.506 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/video.pyc
+12-23 18:46:31.507 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/videoplayer.pyc
+12-23 18:46:31.509 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/vkeyboard.pyc
+12-23 18:46:31.510 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/uix/widget.pyc
+12-23 18:46:31.513 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/utils.pyc
+12-23 18:46:31.515 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/vector.pyc
+12-23 18:46:31.516 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/weakmethod.pyc
+12-23 18:46:31.516 10884 10902 V python  : extracting _python_bundle/site-packages/kivy/weakproxy.so
+12-23 18:46:31.523 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/
+12-23 18:46:31.524 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/METADATA
+12-23 18:46:31.525 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/RECORD
+12-23 18:46:31.526 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/WHEEL
+12-23 18:46:31.526 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/licenses/
+12-23 18:46:31.526 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/licenses/LICENSE
+12-23 18:46:31.527 10884 10902 V python  : extracting _python_bundle/site-packages/pyjnius-1.7.0.dist-info/top_level.txt
+12-23 18:46:31.527 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/
+12-23 18:46:31.527 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/INSTALLER
+12-23 18:46:31.528 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/METADATA
+12-23 18:46:31.529 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/RECORD
+12-23 18:46:31.529 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/REQUESTED
+12-23 18:46:31.529 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/WHEEL
+12-23 18:46:31.530 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/licenses/
+12-23 18:46:31.530 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/licenses/LICENSE
+12-23 18:46:31.531 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/licenses/NOTICE
+12-23 18:46:31.531 10884 10902 V python  : extracting _python_bundle/site-packages/requests-2.34.2.dist-info/top_level.txt
+12-23 18:46:31.532 10884 10902 V python  : extracting _python_bundle/site-packages/requests/
+12-23 18:46:31.532 10884 10902 V python  : extracting _python_bundle/site-packages/requests/__init__.pyc
+12-23 18:46:31.533 10884 10902 V python  : extracting _python_bundle/site-packages/requests/__version__.pyc
+12-23 18:46:31.534 10884 10902 V python  : extracting _python_bundle/site-packages/requests/_internal_utils.pyc
+12-23 18:46:31.534 10884 10902 V python  : extracting _python_bundle/site-packages/requests/_types.pyc
+12-23 18:46:31.535 10884 10902 V python  : extracting _python_bundle/site-packages/requests/adapters.pyc
+12-23 18:46:31.537 10884 10902 V python  : extracting _python_bundle/site-packages/requests/api.pyc
+12-23 18:46:31.537 10884 10902 V python  : extracting _python_bundle/site-packages/requests/auth.pyc
+12-23 18:46:31.539 10884 10902 V python  : extracting _python_bundle/site-packages/requests/certs.pyc
+12-23 18:46:31.539 10884 10902 V python  : extracting _python_bundle/site-packages/requests/compat.pyc
+12-23 18:46:31.540 10884 10902 V python  : extracting _python_bundle/site-packages/requests/cookies.pyc
+12-23 18:46:31.541 10884 10902 V python  : extracting _python_bundle/site-packages/requests/exceptions.pyc
+12-23 18:46:31.542 10884 10902 V python  : extracting _python_bundle/site-packages/requests/help.pyc
+12-23 18:46:31.543 10884 10902 V python  : extracting _python_bundle/site-packages/requests/hooks.pyc
+12-23 18:46:31.544 10884 10902 V python  : extracting _python_bundle/site-packages/requests/models.pyc
+12-23 18:46:31.547 10884 10902 V python  : extracting _python_bundle/site-packages/requests/packages.pyc
+12-23 18:46:31.548 10884 10902 V python  : extracting _python_bundle/site-packages/requests/py.typed
+12-23 18:46:31.548 10884 10902 V python  : extracting _python_bundle/site-packages/requests/sessions.pyc
+12-23 18:46:31.551 10884 10902 V python  : extracting _python_bundle/site-packages/requests/status_codes.pyc
+12-23 18:46:31.553 10884 10902 V python  : extracting _python_bundle/site-packages/requests/structures.pyc
+12-23 18:46:31.554 10884 10902 V python  : extracting _python_bundle/site-packages/requests/utils.pyc
+12-23 18:46:31.557 10884 10902 V python  : extracting _python_bundle/site-packages/setup_sdist.pyc
+12-23 18:46:31.558 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/
+12-23 18:46:31.565 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/INSTALLER
+12-23 18:46:31.566 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/METADATA
+12-23 18:46:31.567 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/RECORD
+12-23 18:46:31.571 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/REQUESTED
+12-23 18:46:31.571 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/WHEEL
+12-23 18:46:31.572 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/entry_points.txt
+12-23 18:46:31.573 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/licenses/
+12-23 18:46:31.573 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/licenses/LICENSE
+12-23 18:46:31.573 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools-84.2.1.dist-info/top_level.txt
+12-23 18:46:31.574 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/
+12-23 18:46:31.574 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/__init__.pyc
+12-23 18:46:31.576 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_core_metadata.pyc
+12-23 18:46:31.578 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_discovery.pyc
+12-23 18:46:31.578 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/
+12-23 18:46:31.579 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/__init__.pyc
+12-23 18:46:31.579 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/_dataclass.pyc
+12-23 18:46:31.580 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/_log.pyc
+12-23 18:46:31.580 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/_macos_compat.pyc
+12-23 18:46:31.581 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/_modified.pyc
+12-23 18:46:31.582 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/_msvccompiler.pyc
+12-23 18:46:31.582 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/archive_util.pyc
+12-23 18:46:31.583 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/ccompiler.pyc
+12-23 18:46:31.585 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/cmd.pyc
+12-23 18:46:31.586 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/
+12-23 18:46:31.586 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/__init__.pyc
+12-23 18:46:31.587 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/_framework_compat.pyc
+12-23 18:46:31.587 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/bdist.pyc
+12-23 18:46:31.589 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/bdist_dumb.pyc
+12-23 18:46:31.590 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/bdist_rpm.pyc
+12-23 18:46:31.592 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/build.pyc
+12-23 18:46:31.593 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/build_clib.pyc
+12-23 18:46:31.594 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/build_ext.pyc
+12-23 18:46:31.597 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/build_py.pyc
+12-23 18:46:31.600 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/build_scripts.pyc
+12-23 18:46:31.601 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/check.pyc
+12-23 18:46:31.602 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/clean.pyc
+12-23 18:46:31.603 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/config.pyc
+12-23 18:46:31.605 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install.pyc
+12-23 18:46:31.607 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install_data.pyc
+12-23 18:46:31.608 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install_egg_info.pyc
+12-23 18:46:31.608 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install_headers.pyc
+12-23 18:46:31.609 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install_lib.pyc
+12-23 18:46:31.610 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/install_scripts.pyc
+12-23 18:46:31.610 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/command/sdist.pyc
+12-23 18:46:31.612 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compat/
+12-23 18:46:31.612 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compat/__init__.pyc
+12-23 18:46:31.613 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compat/numpy.pyc
+12-23 18:46:31.614 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compat/py310.pyc
+12-23 18:46:31.615 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/
+12-23 18:46:31.615 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/
+12-23 18:46:31.616 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/base.pyc
+12-23 18:46:31.618 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/cygwin.pyc
+12-23 18:46:31.620 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/errors.pyc
+12-23 18:46:31.621 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/msvc.pyc
+12-23 18:46:31.623 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/py.typed
+12-23 18:46:31.623 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/unix.pyc
+12-23 18:46:31.625 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/C/zos.pyc
+12-23 18:46:31.627 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/_modified.pyc
+12-23 18:46:31.627 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/_util.pyc
+12-23 18:46:31.628 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/errors.pyc
+12-23 18:46:31.629 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/logging.pyc
+12-23 18:46:31.629 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/platform/
+12-23 18:46:31.629 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/platform/detect.pyc
+12-23 18:46:31.631 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/compilers/platform/macos.pyc
+12-23 18:46:31.631 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/core.pyc
+12-23 18:46:31.632 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/cygwinccompiler.pyc
+12-23 18:46:31.633 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/debug.pyc
+12-23 18:46:31.633 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/dep_util.pyc
+12-23 18:46:31.634 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/dir_util.pyc
+12-23 18:46:31.635 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/dist.pyc
+12-23 18:46:31.642 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/errors.pyc
+12-23 18:46:31.643 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/extension.pyc
+12-23 18:46:31.645 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/fancy_getopt.pyc
+12-23 18:46:31.646 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/file_util.pyc
+12-23 18:46:31.648 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/filelist.pyc
+12-23 18:46:31.649 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/log.pyc
+12-23 18:46:31.649 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/py.typed
+12-23 18:46:31.650 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/spawn.pyc
+12-23 18:46:31.651 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/sysconfig.pyc
+12-23 18:46:31.652 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/text_file.pyc
+12-23 18:46:31.653 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/unixccompiler.pyc
+12-23 18:46:31.653 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/util.pyc
+12-23 18:46:31.655 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/version.pyc
+12-23 18:46:31.656 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/versionpredicate.pyc
+12-23 18:46:31.657 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_distutils/zosccompiler.pyc
+12-23 18:46:31.658 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_entry_points.pyc
+12-23 18:46:31.659 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_imp.pyc
+12-23 18:46:31.660 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_importlib.pyc
+12-23 18:46:31.660 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_itertools.pyc
+12-23 18:46:31.661 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_normalization.pyc
+12-23 18:46:31.661 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_path.pyc
+12-23 18:46:31.662 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_reqs.pyc
+12-23 18:46:31.662 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_scripts.pyc
+12-23 18:46:31.664 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_shutil.pyc
+12-23 18:46:31.665 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_static.pyc
+12-23 18:46:31.665 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/
+12-23 18:46:31.666 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/.lock
+12-23 18:46:31.666 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/
+12-23 18:46:31.666 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/INSTALLER
+12-23 18:46:31.667 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE
+12-23 18:46:31.667 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/METADATA
+12-23 18:46:31.669 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/RECORD
+12-23 18:46:31.669 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/REQUESTED
+12-23 18:46:31.670 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/WHEEL
+12-23 18:46:31.670 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/top_level.txt
+12-23 18:46:31.671 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/
+12-23 18:46:31.671 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/__init__.pyc
+12-23 18:46:31.672 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/autoasync.pyc
+12-23 18:46:31.672 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/autocommand.pyc
+12-23 18:46:31.673 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/automain.pyc
+12-23 18:46:31.673 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/autoparse.pyc
+12-23 18:46:31.674 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/autocommand/errors.pyc
+12-23 18:46:31.675 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/
+12-23 18:46:31.675 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/INSTALLER
+12-23 18:46:31.675 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE
+12-23 18:46:31.676 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/METADATA
+12-23 18:46:31.676 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/RECORD
+12-23 18:46:31.677 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/REQUESTED
+12-23 18:46:31.677 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/WHEEL
+12-23 18:46:31.677 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/top_level.txt
+12-23 18:46:31.678 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/
+12-23 18:46:31.678 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/__init__.pyc
+12-23 18:46:31.678 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/
+12-23 18:46:31.679 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/__init__.pyc
+12-23 18:46:31.686 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/__main__.pyc
+12-23 18:46:31.687 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/compat/
+12-23 18:46:31.687 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/compat/__init__.pyc
+12-23 18:46:31.688 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/backports/tarfile/compat/py38.pyc
+12-23 18:46:31.688 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/
+12-23 18:46:31.688 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/INSTALLER
+12-23 18:46:31.689 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/METADATA
+12-23 18:46:31.690 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/RECORD
+12-23 18:46:31.691 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/REQUESTED
+12-23 18:46:31.691 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/WHEEL
+12-23 18:46:31.691 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/
+12-23 18:46:31.691 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE
+12-23 18:46:31.692 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/top_level.txt
+12-23 18:46:31.693 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/
+12-23 18:46:31.693 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/__init__.pyc
+12-23 18:46:31.696 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_adapters.pyc
+12-23 18:46:31.697 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_collections.pyc
+12-23 18:46:31.698 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_compat.pyc
+12-23 18:46:31.698 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_functools.pyc
+12-23 18:46:31.699 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_itertools.pyc
+12-23 18:46:31.699 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_meta.pyc
+12-23 18:46:31.700 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_text.pyc
+12-23 18:46:31.701 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/_typing.pyc
+12-23 18:46:31.702 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/compat/
+12-23 18:46:31.702 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/compat/__init__.pyc
+12-23 18:46:31.703 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/compat/py311.pyc
+12-23 18:46:31.704 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/compat/py39.pyc
+12-23 18:46:31.705 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/diagnose.pyc
+12-23 18:46:31.705 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/importlib_metadata/py.typed
+12-23 18:46:31.706 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/
+12-23 18:46:31.706 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/INSTALLER
+12-23 18:46:31.706 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE
+12-23 18:46:31.707 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/METADATA
+12-23 18:46:31.707 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/RECORD
+12-23 18:46:31.708 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/REQUESTED
+12-23 18:46:31.708 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/WHEEL
+12-23 18:46:31.708 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/top_level.txt
+12-23 18:46:31.709 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/
+12-23 18:46:31.709 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/context/
+12-23 18:46:31.709 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/context/__init__.pyc
+12-23 18:46:31.710 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/context/py.typed
+12-23 18:46:31.711 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/functools/
+12-23 18:46:31.711 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/functools/__init__.pyc
+12-23 18:46:31.713 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/functools/__init__.pyi
+12-23 18:46:31.713 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/functools/py.typed
+12-23 18:46:31.714 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/
+12-23 18:46:31.714 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/Lorem ipsum.txt
+12-23 18:46:31.715 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/__init__.pyc
+12-23 18:46:31.717 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/layouts.pyc
+12-23 18:46:31.717 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/show-newlines.pyc
+12-23 18:46:31.718 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/strip-prefix.pyc
+12-23 18:46:31.718 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/to-dvorak.pyc
+12-23 18:46:31.719 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco/text/to-qwerty.pyc
+12-23 18:46:31.720 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/
+12-23 18:46:31.720 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/INSTALLER
+12-23 18:46:31.721 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/METADATA
+12-23 18:46:31.722 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/RECORD
+12-23 18:46:31.722 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/REQUESTED
+12-23 18:46:31.722 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/WHEEL
+12-23 18:46:31.723 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/
+12-23 18:46:31.723 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE
+12-23 18:46:31.724 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/top_level.txt
+12-23 18:46:31.725 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/
+12-23 18:46:31.726 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/INSTALLER
+12-23 18:46:31.726 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/METADATA
+12-23 18:46:31.726 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/RECORD
+12-23 18:46:31.727 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/REQUESTED
+12-23 18:46:31.727 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/WHEEL
+12-23 18:46:31.728 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/
+12-23 18:46:31.728 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE
+12-23 18:46:31.729 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/top_level.txt
+12-23 18:46:31.729 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/
+12-23 18:46:31.730 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/INSTALLER
+12-23 18:46:31.731 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/METADATA
+12-23 18:46:31.732 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/RECORD
+12-23 18:46:31.733 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/REQUESTED
+12-23 18:46:31.734 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/WHEEL
+12-23 18:46:31.734 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/
+12-23 18:46:31.735 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE
+12-23 18:46:31.736 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/
+12-23 18:46:31.736 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/__init__.pyc
+12-23 18:46:31.737 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/__init__.pyi
+12-23 18:46:31.738 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/more.pyc
+12-23 18:46:31.745 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/more.pyi
+12-23 18:46:31.747 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/py.typed
+12-23 18:46:31.747 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/recipes.pyc
+12-23 18:46:31.750 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/more_itertools/recipes.pyi
+12-23 18:46:31.751 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/
+12-23 18:46:31.752 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/INSTALLER
+12-23 18:46:31.752 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/METADATA
+12-23 18:46:31.753 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/RECORD
+12-23 18:46:31.754 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/REQUESTED
+12-23 18:46:31.755 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/WHEEL
+12-23 18:46:31.756 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/
+12-23 18:46:31.756 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE
+12-23 18:46:31.757 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE
+12-23 18:46:31.758 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD
+12-23 18:46:31.759 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/
+12-23 18:46:31.759 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/__init__.pyc
+12-23 18:46:31.762 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_elffile.pyc
+12-23 18:46:31.766 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_manylinux.pyc
+12-23 18:46:31.769 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_musllinux.pyc
+12-23 18:46:31.770 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_parser.pyc
+12-23 18:46:31.772 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_ranges.pyc
+12-23 18:46:31.776 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_structures.pyc
+12-23 18:46:31.776 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/_tokenizer.pyc
+12-23 18:46:31.777 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/dependency_groups.pyc
+12-23 18:46:31.778 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/direct_url.pyc
+12-23 18:46:31.780 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/errors.pyc
+12-23 18:46:31.780 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/licenses/
+12-23 18:46:31.781 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/licenses/__init__.pyc
+12-23 18:46:31.782 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/licenses/_spdx.pyc
+12-23 18:46:31.785 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/markers.pyc
+12-23 18:46:31.787 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/metadata.pyc
+12-23 18:46:31.789 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/py.typed
+12-23 18:46:31.789 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/pylock.pyc
+12-23 18:46:31.792 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/ranges.pyc
+12-23 18:46:31.796 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/requirements.pyc
+12-23 18:46:31.797 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/specifiers.pyc
+12-23 18:46:31.799 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/tags.pyc
+12-23 18:46:31.802 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/utils.pyc
+12-23 18:46:31.803 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/packaging/version.pyc
+12-23 18:46:31.805 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/
+12-23 18:46:31.806 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/INSTALLER
+12-23 18:46:31.806 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/METADATA
+12-23 18:46:31.807 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/RECORD
+12-23 18:46:31.807 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/REQUESTED
+12-23 18:46:31.808 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/WHEEL
+12-23 18:46:31.808 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/
+12-23 18:46:31.808 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE
+12-23 18:46:31.809 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/
+12-23 18:46:31.809 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/__init__.pyc
+12-23 18:46:31.810 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/__main__.pyc
+12-23 18:46:31.811 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/android.pyc
+12-23 18:46:31.812 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/api.pyc
+12-23 18:46:31.813 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/macos.pyc
+12-23 18:46:31.813 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/py.typed
+12-23 18:46:31.814 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/unix.pyc
+12-23 18:46:31.816 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/version.pyc
+12-23 18:46:31.816 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/platformdirs/windows.pyc
+12-23 18:46:31.818 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/
+12-23 18:46:31.818 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/INSTALLER
+12-23 18:46:31.819 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/METADATA
+12-23 18:46:31.820 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/RECORD
+12-23 18:46:31.820 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/REQUESTED
+12-23 18:46:31.821 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/WHEEL
+12-23 18:46:31.821 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/
+12-23 18:46:31.822 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE
+12-23 18:46:31.823 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/
+12-23 18:46:31.823 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/__init__.pyc
+12-23 18:46:31.823 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/_parser.pyc
+12-23 18:46:31.826 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/_re.pyc
+12-23 18:46:31.826 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/_types.pyc
+12-23 18:46:31.827 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/tomli/py.typed
+12-23 18:46:31.827 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/
+12-23 18:46:31.827 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/INSTALLER
+12-23 18:46:31.827 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/METADATA
+12-23 18:46:31.828 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/RECORD
+12-23 18:46:31.828 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/REQUESTED
+12-23 18:46:31.829 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/WHEEL
+12-23 18:46:31.829 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/entry_points.txt
+12-23 18:46:31.830 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/
+12-23 18:46:31.830 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt
+12-23 18:46:31.831 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/
+12-23 18:46:31.832 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/__init__.pyc
+12-23 18:46:31.832 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/__main__.pyc
+12-23 18:46:31.832 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_bdist_wheel.pyc
+12-23 18:46:31.835 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/
+12-23 18:46:31.835 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/__init__.pyc
+12-23 18:46:31.836 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/convert.pyc
+12-23 18:46:31.837 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/pack.pyc
+12-23 18:46:31.838 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/tags.pyc
+12-23 18:46:31.838 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_commands/unpack.pyc
+12-23 18:46:31.839 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_metadata.pyc
+12-23 18:46:31.840 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/_setuptools_logging.pyc
+12-23 18:46:31.841 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/bdist_wheel.pyc
+12-23 18:46:31.841 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/macosx_libfile.pyc
+12-23 18:46:31.843 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/metadata.pyc
+12-23 18:46:31.843 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/wheel/wheelfile.pyc
+12-23 18:46:31.844 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/
+12-23 18:46:31.845 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/INSTALLER
+12-23 18:46:31.845 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/METADATA
+12-23 18:46:31.846 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/RECORD
+12-23 18:46:31.847 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/REQUESTED
+12-23 18:46:31.847 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/WHEEL
+12-23 18:46:31.849 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/
+12-23 18:46:31.850 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE
+12-23 18:46:31.850 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/top_level.txt
+12-23 18:46:31.851 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/
+12-23 18:46:31.851 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/__init__.pyc
+12-23 18:46:31.853 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/_functools.pyc
+12-23 18:46:31.854 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/compat/
+12-23 18:46:31.855 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/compat/__init__.pyc
+12-23 18:46:31.856 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/compat/overlay.pyc
+12-23 18:46:31.856 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/compat/py310.pyc
+12-23 18:46:31.857 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/compat/py313.pyc
+12-23 18:46:31.858 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/_vendor/zipp/glob.pyc
+12-23 18:46:31.858 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/archive_util.pyc
+12-23 18:46:31.859 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/build_meta.pyc
+12-23 18:46:31.862 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/cli-32.exe
+12-23 18:46:31.864 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/cli-64.exe
+12-23 18:46:31.866 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/cli-arm64.exe
+12-23 18:46:31.867 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/cli.exe
+12-23 18:46:31.869 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/
+12-23 18:46:31.869 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/__init__.pyc
+12-23 18:46:31.870 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/_requirestxt.pyc
+12-23 18:46:31.871 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/alias.pyc
+12-23 18:46:31.872 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/bdist_egg.pyc
+12-23 18:46:31.874 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/bdist_rpm.pyc
+12-23 18:46:31.875 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/bdist_wheel.pyc
+12-23 18:46:31.878 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/build.pyc
+12-23 18:46:31.879 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/build_clib.pyc
+12-23 18:46:31.880 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/build_ext.pyc
+12-23 18:46:31.883 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/build_py.pyc
+12-23 18:46:31.885 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/develop.pyc
+12-23 18:46:31.886 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/dist_info.pyc
+12-23 18:46:31.886 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/easy_install.pyc
+12-23 18:46:31.887 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/editable_wheel.pyc
+12-23 18:46:31.890 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/egg_info.pyc
+12-23 18:46:31.895 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/install.pyc
+12-23 18:46:31.897 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/install_egg_info.pyc
+12-23 18:46:31.898 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/install_lib.pyc
+12-23 18:46:31.899 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/install_scripts.pyc
+12-23 18:46:31.900 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/rotate.pyc
+12-23 18:46:31.901 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/saveopts.pyc
+12-23 18:46:31.901 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/sdist.pyc
+12-23 18:46:31.903 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/setopt.pyc
+12-23 18:46:31.904 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/command/test.pyc
+12-23 18:46:31.905 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/
+12-23 18:46:31.905 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/__init__.pyc
+12-23 18:46:31.905 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/py310.pyc
+12-23 18:46:31.906 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/py311.pyc
+12-23 18:46:31.907 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/py312.pyc
+12-23 18:46:31.907 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/compat/py39.pyc
+12-23 18:46:31.907 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/
+12-23 18:46:31.908 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/NOTICE
+12-23 18:46:31.909 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/__init__.pyc
+12-23 18:46:31.911 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_apply_pyprojecttoml.pyc
+12-23 18:46:31.914 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/
+12-23 18:46:31.914 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/NOTICE
+12-23 18:46:31.916 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/__init__.pyc
+12-23 18:46:31.917 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/error_reporting.pyc
+12-23 18:46:31.918 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/extra_validations.pyc
+12-23 18:46:31.919 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_exceptions.pyc
+12-23 18:46:31.920 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_validations.pyc
+12-23 18:46:31.938 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/_validate_pyproject/formats.pyc
+12-23 18:46:31.940 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/distutils.schema.json
+12-23 18:46:31.941 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/expand.pyc
+12-23 18:46:31.944 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/pyprojecttoml.pyc
+12-23 18:46:31.946 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/setupcfg.pyc
+12-23 18:46:31.949 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/config/setuptools.schema.json
+12-23 18:46:31.950 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/depends.pyc
+12-23 18:46:31.955 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/discovery.pyc
+12-23 18:46:31.958 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/dist.pyc
+12-23 18:46:31.962 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/errors.pyc
+12-23 18:46:31.964 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/extension.pyc
+12-23 18:46:31.965 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/glob.pyc
+12-23 18:46:31.966 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/gui-32.exe
+12-23 18:46:31.968 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/gui-64.exe
+12-23 18:46:31.970 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/gui-arm64.exe
+12-23 18:46:31.971 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/gui.exe
+12-23 18:46:31.972 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/installer.pyc
+12-23 18:46:31.974 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/launch.pyc
+12-23 18:46:31.974 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/launcher manifest.xml
+12-23 18:46:31.975 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/logging.pyc
+12-23 18:46:31.975 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/modified.pyc
+12-23 18:46:31.975 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/monkey.pyc
+12-23 18:46:31.977 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/msvc.pyc
+12-23 18:46:31.980 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/namespaces.pyc
+12-23 18:46:31.981 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/script (dev).tmpl
+12-23 18:46:31.981 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/script.tmpl
+12-23 18:46:31.982 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/unicode_utils.pyc
+12-23 18:46:31.982 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/version.pyc
+12-23 18:46:31.983 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/warnings.pyc
+12-23 18:46:31.984 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/wheel.pyc
+12-23 18:46:31.986 10884 10902 V python  : extracting _python_bundle/site-packages/setuptools/windows_support.pyc
+12-23 18:46:31.990 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/
+12-23 18:46:31.990 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/INSTALLER
+12-23 18:46:31.991 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/LICENSE
+12-23 18:46:31.992 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/METADATA
+12-23 18:46:31.992 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/RECORD
+12-23 18:46:31.993 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/REQUESTED
+12-23 18:46:31.994 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/WHEEL
+12-23 18:46:31.995 10884 10902 V python  : extracting _python_bundle/site-packages/six-1.17.0.dist-info/top_level.txt
+12-23 18:46:31.996 10884 10902 V python  : extracting _python_bundle/site-packages/six.pyc
+12-23 18:46:32.000 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/
+12-23 18:46:32.002 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/INSTALLER
+12-23 18:46:32.004 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/METADATA
+12-23 18:46:32.005 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/RECORD
+12-23 18:46:32.006 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/REQUESTED
+12-23 18:46:32.006 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/WHEEL
+12-23 18:46:32.006 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/licenses/
+12-23 18:46:32.007 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3-2.8.1.dist-info/licenses/LICENSE.txt
+12-23 18:46:32.009 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/
+12-23 18:46:32.009 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/__init__.pyc
+12-23 18:46:32.010 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/_base_connection.pyc
+12-23 18:46:32.011 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/_collections.pyc
+12-23 18:46:32.013 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/_request_methods.pyc
+12-23 18:46:32.015 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/_version.pyc
+12-23 18:46:32.015 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/connection.pyc
+12-23 18:46:32.018 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/connectionpool.pyc
+12-23 18:46:32.021 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/
+12-23 18:46:32.022 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/__init__.pyc
+12-23 18:46:32.022 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/
+12-23 18:46:32.022 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/__init__.pyc
+12-23 18:46:32.023 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/connection.pyc
+12-23 18:46:32.024 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/emscripten_fetch_worker.js
+12-23 18:46:32.025 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/fetch.pyc
+12-23 18:46:32.027 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/request.pyc
+12-23 18:46:32.027 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/emscripten/response.pyc
+12-23 18:46:32.028 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/pyopenssl.pyc
+12-23 18:46:32.032 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/contrib/socks.pyc
+12-23 18:46:32.033 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/exceptions.pyc
+12-23 18:46:32.035 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/fields.pyc
+12-23 18:46:32.036 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/filepost.pyc
+12-23 18:46:32.036 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/http2/
+12-23 18:46:32.037 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/http2/__init__.pyc
+12-23 18:46:32.038 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/http2/connection.pyc
+12-23 18:46:32.040 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/http2/probe.pyc
+12-23 18:46:32.040 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/poolmanager.pyc
+12-23 18:46:32.042 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/py.typed
+12-23 18:46:32.042 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/response.pyc
+12-23 18:46:32.046 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/
+12-23 18:46:32.046 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/__init__.pyc
+12-23 18:46:32.047 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/connection.pyc
+12-23 18:46:32.047 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/proxy.pyc
+12-23 18:46:32.048 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/request.pyc
+12-23 18:46:32.049 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/response.pyc
+12-23 18:46:32.049 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/retry.pyc
+12-23 18:46:32.051 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/ssl_.pyc
+12-23 18:46:32.052 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/ssl_match_hostname.pyc
+12-23 18:46:32.053 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/ssltransport.pyc
+12-23 18:46:32.054 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/timeout.pyc
+12-23 18:46:32.055 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/url.pyc
+12-23 18:46:32.057 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/util.pyc
+12-23 18:46:32.057 10884 10902 V python  : extracting _python_bundle/site-packages/urllib3/util/wait.pyc
+12-23 18:46:32.058 10884 10902 V python  : extracting _python_bundle/stdlib.zip
+12-23 18:46:32.702 10884 10912 I python  : Initializing Python for Android
+12-23 18:46:32.702 10884 10912 I python  : Setting additional env vars from p4a_env_vars.txt
+12-23 18:46:32.703 10884 10912 I python  : Changing directory to '/data/user/0/org.thanatos.thanatosmwr/files/app'
+12-23 18:46:32.703 10884 10912 I python  : symlink: libpythonbin.so -> python
+12-23 18:46:32.703 10884 10912 I python  : Preparing to initialize python
+12-23 18:46:32.706 10884 10912 I python  : _python_bundle dir exists
+12-23 18:46:32.707 10884 10912 I python  : set wchar paths...
+12-23 18:46:32.791 10884 10912 I python  : Initialized python
+12-23 18:46:32.791 10884 10912 I python  : testing python print redirection
+12-23 18:46:32.793 10884 10912 I python  : Android kivy bootstrap done. __name__ is __main__
+12-23 18:46:32.972 10884 10912 I python  : [WARNING] [Config      ] Older configuration version detected (0 instead of 27)
+12-23 18:46:32.972 10884 10912 I python  : [WARNING] [Config      ] Upgrading configuration in progress.
+12-23 18:46:32.972 10884 10912 I python  : [DEBUG  ] [Config      ] Upgrading from 0 to 1
+12-23 18:46:32.976 10884 10912 I python  : [INFO   ] [Logger      ] Record log in /data/user/0/org.thanatos.thanatosmwr/files/app/.kivy/logs/kivy_26-12-23_0.txt
+12-23 18:46:32.977 10884 10912 I python  : [INFO   ] [Kivy        ] v2.3.1
+12-23 18:46:32.977 10884 10912 I python  : [INFO   ] [Kivy        ] Installed at "/data/user/0/org.thanatos.thanatosmwr/files/app/_python_bundle/site-packages/kivy/__init__.pyc"
+12-23 18:46:32.978 10884 10912 I python  : [INFO   ] [Python      ] v3.14.2 (main, Dec 23 2026, 17:26:54) [Clang 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4
+12-23 18:46:32.978 10884 10912 I python  : [INFO   ] [Python      ] Interpreter at "/data/user/0/org.thanatos.thanatosmwr/files/app/.bin/python"
+12-23 18:46:32.979 10884 10912 I python  : [INFO   ] [Logger      ] Purge log fired. Processing...
+12-23 18:46:32.980 10884 10912 I python  : [INFO   ] [Logger      ] Purge finished!
+12-23 18:46:34.097 10884 10912 I python  : [INFO   ] [Factory     ] 195 symbols loaded
+12-23 18:46:34.349 10884 10912 I python  : [INFO   ] [Image       ] Providers: img_tex, img_dds, img_sdl2 (img_pil, img_ffpyplayer ignored)
+12-23 18:46:34.374 10884 10912 I python  : [INFO   ] [Text        ] Provider: sdl2
+12-23 18:46:34.428 10884 10912 I python  : [INFO   ] [Window      ] Provider: sdl2
+12-23 18:46:34.577 10884 10912 I python  : [INFO   ] [GL          ] Using the "OpenGL ES 2" graphics system
+12-23 18:46:34.579 10884 10912 I python  : [INFO   ] [GL          ] Backend used <sdl2>
+12-23 18:46:34.580 10884 10912 I python  : [INFO   ] [GL          ] OpenGL version <b'OpenGL ES 2.0 (4.5.0 NVIDIA 610.91)'>
+12-23 18:46:34.581 10884 10912 I python  : [INFO   ] [GL          ] OpenGL vendor <b'Google (NVIDIA Corporation)'>
+12-23 18:46:34.583 10884 10912 I python  : [INFO   ] [GL          ] OpenGL renderer <b'Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 3070 Laptop GPU/PCIe/SSE2)'>
+12-23 18:46:34.585 10884 10912 I python  : [INFO   ] [GL          ] OpenGL parsed version: 2, 0
+12-23 18:46:34.587 10884 10912 I python  : [INFO   ] [GL          ] Texture max size <32768>
+12-23 18:46:34.589 10884 10912 I python  : [INFO   ] [GL          ] Texture max units <32>
+12-23 18:46:34.642 10884 10912 I python  : [INFO   ] [Window      ] auto add sdl2 input provider
+12-23 18:46:34.643 10884 10912 I python  : [INFO   ] [Window      ] virtual keyboard not allowed, single mode, not docked
+12-23 18:46:34.752 10884 10912 I python  : [WARNING] [Base        ] Unknown <android> provider
+12-23 18:46:34.752 10884 10912 I python  : [INFO   ] [Base        ] Start application main loop
+12-23 18:46:34.759 10884 10912 I python  : [INFO   ] [GL          ] NPOT texture support is available
+12-23 18:46:36.724 10884 10912 I python  : [THANATOS] TEST_OK
+12-23 18:47:07.856 10932 10932 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 18:47:07.956 10932 10932 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-23 18:47:08.094 10932 10932 I AndroidRuntime: VM exiting with result code 0.

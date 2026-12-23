@@ -1,0 +1,1 @@
+15a7f191996aa3c62bbb92b89572d5e951c4994c03370b9c3b955384801b3f3a  mobile/bin/thanatosmwr-0.1.0-x86-debug.apk

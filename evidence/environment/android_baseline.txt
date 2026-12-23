@@ -1,0 +1,66 @@
+=== DATE ===
+2026-12-20T20:50:44+01:00
+=== ANDROID VERSION ===
+8.1.0
+=== API LEVEL ===
+27
+=== KERNEL ===
+Linux localhost 3.18.91+ #1 SMP PREEMPT Thu Jan 25 02:43:49 UTC 2018 i686
+=== ARCHITECTURE ===
+i686
+=== MEMORY ===
+MemTotal:        2046712 kB
+MemFree:          297264 kB
+MemAvailable:    1450868 kB
+Buffers:           35636 kB
+Cached:          1170656 kB
+SwapCached:            0 kB
+Active:           982372 kB
+Inactive:         583376 kB
+Active(anon):     361572 kB
+Inactive(anon):     1640 kB
+Active(file):     620800 kB
+Inactive(file):   581736 kB
+Unevictable:         256 kB
+Mlocked:             256 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 8 kB
+Writeback:             0 kB
+AnonPages:        359744 kB
+Mapped:           482708 kB
+Shmem:              3756 kB
+Slab:              69248 kB
+SReclaimable:      27732 kB
+SUnreclaim:        41516 kB
+KernelStack:       17712 kB
+PageTables:        22660 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1023356 kB
+Committed_AS:   40399972 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       91924 kB
+VmallocChunk:   34359579140 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+DirectMap4k:       14168 kB
+DirectMap2M:     2082816 kB
+DirectMap1G:           0 kB
+=== STORAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          853M  2.8M  851M   1% /
+tmpfs           999M  488K  999M   1% /dev
+/dev/block/vda1 2.4G  1.4G  936M  62% /system
+/dev/block/vde1  90M   34M   54M  39% /vendor
+tmpfs           999M     0  999M   0% /mnt
+/dev/block/vdb   61M   56K   60M   1% /cache
+/dev/block/dm-0  10G  137M   10G   2% /data
+/data/media      10G  137M   10G   2% /storage/emulated
+=== DISPLAY ===
+Physical size: 1080x1920
+Physical density: 480

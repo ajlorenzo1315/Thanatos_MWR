@@ -1,0 +1,63 @@
+=== DATE ===
+2026-12-20T21:04:24+01:00
+=== ANDROID ===
+8.1.0
+27
+i686
+=== PYTHON ===
+Python 3.12.3
+=== JAVA ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+=== DEPENDENCIES ===
+Name: Kivy
+Version: 2.3.2
+Summary: An open-source Python framework for developing GUI apps that work cross-platform, including desktop, mobile and embedded platforms.
+Home-page: http://kivy.org
+Author: Kivy Team and other contributors
+Author-email: kivy-dev@googlegroups.com
+License: MIT
+Location: /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/.venv/lib/python3.12/site-packages
+Requires: docutils, filetype, Kivy-Garden, pygments, requests
+Required-by: 
+---
+Name: buildozer
+Version: 1.6.0
+Summary: Turns Python applications into binary packages ready for installation on a number of platforms.
+Home-page: https://github.com/kivy/buildozer
+Author: Mathieu Virbel
+Author-email: mat@kivy.org
+License: MIT
+Location: /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/.venv/lib/python3.12/site-packages
+Requires: cython, packaging, pexpect
+Required-by: 
+---
+Name: Cython
+Version: 0.29.37
+Summary: The Cython compiler for writing C extensions for the Python language.
+Home-page: http://cython.org/
+Author: Robert Bradshaw, Stefan Behnel, Dag Seljebotn, Greg Ewing, et al.
+Author-email: cython-devel@python.org
+License: Apache
+Location: /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/.venv/lib/python3.12/site-packages
+Requires: 
+Required-by: buildozer
+---
+Name: pyjnius
+Version: 1.9.0
+Summary: A Python library for accessing access Java classes as using the Java Native Interface (JNI).
+Home-page: https://github.com/kivy/pyjnius
+Author: Kivy Team and other contributors
+Author-email: kivy-dev@googlegroups.com
+License: 
+Location: /mnt/c/Users/ajlor/Desktop/git/Ciberseguridad_Munics_clean/Analisi_malware/Thanatos_MWR/.venv/lib/python3.12/site-packages
+Requires: 
+Required-by: 
+=== RESOURCES ===
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       1.8Gi       9.5Gi       5.1Mi       663Mi       9.9Gi
+Swap:          8.0Gi          0B       8.0Gi
+16
+Filesystem      Size  Used Avail Use% Mounted on
+C:\             954G  855G   99G  90% /mnt/c
