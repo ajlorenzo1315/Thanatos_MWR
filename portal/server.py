@@ -79,11 +79,37 @@ h1{font-size:28px;color:#61d6ae;margin:0}p{color:#b4c6cf;line-height:1.55}sectio
 h2{font-size:19px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 article{background:#20303e;border:1px solid #334759;border-radius:12px;padding:18px}
 small{display:block;color:#a8bed0}strong{display:block;font-size:26px;margin-top:8px}a{color:#61d6ae}
+.connection{margin-top:20px;padding:20px;background:#20303e;border:1px solid #334759;border-radius:12px}
+button{border:0;border-radius:9px;padding:12px 18px;font:inherit;color:#071b19;background:#61d6ae;cursor:pointer}
+#connection-status{min-height:24px;color:#61d6ae}
 </style><main><header><h1>THANATOS / MWR</h1>
 <p>Informes académicos de seguridad y protección familiar. Consulta local; sin vigilancia ni conexión con el teléfono.</p>
 <p>Informes disponibles: """+str(len(reports))+""" · <a href="/api/summary">JSON</a></p></header>"""+(
         "".join(sections) or "<section><p>Añade manualmente un informe de laboratorio a portal/reports/ y recarga.</p></section>"
-    )+"</main></html>"
+    )+"""
+<section class="connection"><h2>Conexión HTTP local</h2>
+<p>Comprueba el estado del servicio de consulta. No envía datos ni órdenes al teléfono.</p>
+<button id="verify" type="button">Comprobar conexión</button>
+<p id="connection-status" role="status">Pendiente de comprobación.</p></section>
+<script>
+document.getElementById('verify').addEventListener('click',async()=>{
+  const status=document.getElementById('connection-status');
+  const button=document.getElementById('verify');
+  button.disabled=true; status.textContent='Comprobando...';
+  try {
+    const health=await fetch('/health',{cache:'no-store'});
+    if(!health.ok) throw Error('Servicio no disponible');
+    const info=await health.json();
+    if(info.status!=='online'||info.mode!=='local_read_only') throw Error('Servicio inesperado');
+    const response=await fetch('/api/summary',{cache:'no-store'});
+    if(!response.ok) throw Error('Consulta no disponible');
+    const reports=await response.json();
+    if(!Array.isArray(reports)) throw Error('Respuesta inválida');
+    status.textContent='Conectado al portal local · informes disponibles: '+reports.length;
+  } catch(error) { status.textContent='No se pudo consultar el servicio.'; }
+  finally {button.disabled=false;}
+});
+</script></main></html>"""
 
 class Handler(BaseHTTPRequestHandler):
     def send_body(self, code, body, content_type):
