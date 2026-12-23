@@ -14,8 +14,10 @@ package.domain = org.thanatos
 source.dir = .
 
 source.include_exts = py,png,jpg,kv,json,txt
+source.exclude_dirs = tests,bin,evidence,__pycache__,.venv
+source.include_patterns = test_data/*
 
-version = 0.5.3
+version = 1.2.0
 
 requirements = python3,kivy,pyjnius
 

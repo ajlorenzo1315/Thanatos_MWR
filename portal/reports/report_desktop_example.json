@@ -1,0 +1,74 @@
+{
+  "scope": "Academic laboratory; synthetic data only",
+  "timestamp_utc": "2026-12-23T22:19:57.865676+00:00",
+  "state": "completed",
+  "completed_steps": 6,
+  "total_steps": 6,
+  "events": [
+    {
+      "step": "storage",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.866162+00:00"
+    },
+    {
+      "step": "duplicates",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.866451+00:00"
+    },
+    {
+      "step": "privacy",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.866537+00:00"
+    },
+    {
+      "step": "sms",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.866663+00:00"
+    },
+    {
+      "step": "performance",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.878570+00:00"
+    },
+    {
+      "step": "family_demo",
+      "status": "ok",
+      "utc": "2026-12-23T22:19:57.878804+00:00"
+    }
+  ],
+  "updated_utc": "2026-12-23T22:19:57.878811+00:00",
+  "elapsed_ms": 13.144,
+  "storage": {
+    "total": 5225701376,
+    "used": 24576,
+    "free": 5225676800,
+    "percentage": 0.0
+  },
+  "duplicates": {
+    "files": 5,
+    "total_bytes": 138,
+    "recoverable_bytes": 56,
+    "groups": 2
+  },
+  "privacy": {
+    "total": 4,
+    "allowed": 1,
+    "denied": 3
+  },
+  "sms": {
+    "source": "Bundled synthetic SMS fixtures",
+    "count": 3,
+    "sensitive_count": 2
+  },
+  "performance": {
+    "operations": 20,
+    "bytes_per_operation": 950272,
+    "elapsed_ms": 11.464,
+    "process_cpu_ms": 11.477
+  },
+  "family_demo": {
+    "example_count": 3,
+    "review_count": 1
+  },
+  "origin": "desktop_demo"
+}

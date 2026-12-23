@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanatos | Informes locales</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111923;color:#edf4f6;font:16px system-ui;padding:24px}main{max-width:850px;margin:auto}h1{color:#61d6ae;font-size:30px}p{color:#adbdcc;line-height:1.55}.upload,article{background:#1d2b37;border:1px solid #334759;border-radius:12px;padding:18px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}article span{display:block;color:#a8bed0;font-size:13px}article strong{display:block;margin-top:8px;font-size:25px}input{max-width:100%;margin-top:8px}#status{min-height:24px;color:#61d6ae}
+</style>
+<main><h1>Thanatos · Informes de laboratorio</h1><p>Visor sin conexión. Selecciona manualmente un JSON de resultados generado por el laboratorio. El fichero no se transmite a ningún servidor.</p>
+<div class="upload"><label for="file">Informe JSON</label><br><input type="file" id="file" accept=".json,application/json"><p id="status" role="status">No se ha cargado ningún informe.</p></div>
+<div class="metrics" id="metrics"></div>
+</main>
+<script>
+const input=document.getElementById('file'),status=document.getElementById('status'),metrics=document.getElementById('metrics');
+input.addEventListener('change',async()=>{
+metrics.replaceChildren();
+const file=input.files[0];if(!file)return;
+try{
+if(file.size>250000)throw Error('El informe supera el límite del visor.');
+const d=JSON.parse(await file.text());
+if(d.scope!=='Academic laboratory; synthetic data only')throw Error('Formato de informe incorrecto.');
+const fields=[['Archivos analizados',d.duplicates?.files],['Bytes recuperables',d.duplicates?.recoverable_bytes],['SMS de prueba',d.sms?.count],['Operaciones SHA-256',d.performance?.operations],['Tiempo de cálculo (ms)',d.performance?.elapsed_ms],['Tiempo CPU (ms)',d.performance?.process_cpu_ms],['Accesos denegados (modelo)',d.privacy?.denied]];
+for(const [label,value] of fields){if(value!==undefined && (typeof value!=='number'||!Number.isFinite(value)||value<0))throw Error('Métrica no válida.');const card=document.createElement('article'),labelNode=document.createElement('span'),valueNode=document.createElement('strong');labelNode.textContent=label;valueNode.textContent=value===undefined?'Pendiente':String(value);card.append(labelNode,valueNode);metrics.append(card)}
+status.textContent='Informe cargado localmente. Estado: '+(typeof d.state==='string'?d.state:'finalizado');
+}catch(e){metrics.replaceChildren();status.textContent=e.message;}
+});
+</script></html>
