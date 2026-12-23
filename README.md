@@ -1,28 +1,50 @@
-# Thanatos MWR v1.0.0 — Laboratorio académico
-
-Copia revisada del material adjunto. Mantiene paquete org.thanatos.thanatosmwr, compilación x86, API objetivo 35 y mínimo 26 (Android 8/8.1). No modifica los originales.
+# Thanatos MWR v1.4 — Control Center
+Actualización del portal local de informes de v1.3. Incluye la aplicación Kivy v1.2 y el experimento independiente de equivalencia de código. La APK no cambia y no necesita recompilarse si ya tienes esa versión instalada.
 
 ## Alcance
-Panel visible con lectura del dataset SMS sintético incluido, análisis de cinco archivos de prueba, duplicados, ZIP local, privacidad simulada, versión del sistema, benchmark real y exportación manual de informe local. No hay lectura de SMS privados, GPS, captura de otras apps, servicios persistentes, servidor receptor ni control remoto. El experimento de equivalencia es independiente y utiliza funciones aritméticas inocuas. No hay evasión ni mutación del APK.
+El portal presenta métricas agregadas y ejemplos sintéticos, mediante importación manual de informes. No recibe datos del móvil por red, no ejecuta órdenes remotas ni recoge mensajes privados, pantallas, ubicaciones o historiales de terceros. Los informes de escritorio se identifican como tales. Los datos no medidos aparecen como Pendiente.
 
-## Compilación
-Conserva una copia de tu carpeta mobile anterior. Copia los archivos de mobile del ZIP sobre tu proyecto de laboratorio (sin borrar tu caché .buildozer), revisa las diferencias en buildozer.spec, activa .venv y ejecuta desde mobile:
-    python -m unittest discover -s tests -v
-    python -m py_compile main.py modules/*.py
+## Instalación
+Descomprime el ZIP en una carpeta nueva. Para integrar en tu repositorio existente, conserva tus informes y configuración y copia/revisa los archivos de portal/ y tools/check_server.py; no reemplaces mobile/ si ya tienes v1.2. No borres .buildozer.
+
+## Portal (Python 3, biblioteca estándar)
+Desde la raíz, terminal 1:
+    python3 portal/server.py
+
+Abre http://127.0.0.1:8080 en el navegador. Usa Actualizar, selector de informe, navegación y filtro del histórico.
+Terminal 2:
+    python3 tools/check_server.py
+    curl http://127.0.0.1:8080/health
+    curl http://127.0.0.1:8080/api/summary
+
+Añade manualmente exclusivamente un informe agregado del laboratorio en portal/reports/report_*.json. Actualiza el panel. El ejemplo incluido es de escritorio; no es una medición en Android.
+
+## Pruebas
+    python3 -m unittest discover -s portal -v
+    (cd mobile && python3 -m unittest discover -s tests -v)
+    python3 experiments/equivalence.py
+
+## APK (opcional, si aún no tienes v1.2)
+En WSL, con tu entorno de Buildozer configurado:
+    cd mobile
     buildozer -v android debug
-Instala la APK debug en tu emulador autorizado con el ADB de Windows que ya tienes configurado. No se ha compilado aquí: requieren tu SDK, NDK, Java y Android Studio.
+    ADB_WIN="/mnt/c/Users/ajlor/AppData/Local/Android/Sdk/platform-tools/adb.exe"
+    "$ADB_WIN" devices -l
+    ls -lh bin/*.apk
 
-## Evidencias
-El informe local se guarda en el directorio privado de la propia app, con nombre y ruta visibles. Contiene resultados medidos y recuentos, no textos SMS ni remitentes. La compresión de las cinco muestras pequeñas puede aumentar el tamaño por la cabecera ZIP; no altera ni elimina los originales. Se crean como máximo dos archivos ZIP por directorio de prueba.
+Selecciona la APK debug recién generada y usa:
+    "$ADB_WIN" -s emulator-5554 install -r bin/NOMBRE_REAL.apk
 
-## Experimento independiente
-    python experiments/equivalence.py
+Abre Thanatos en el emulador. Lee el aviso, acepta y ejecuta la sesión completa de laboratorio. No se recogen datos privados. El informe local se guarda incrementalmente, y la sesión se cancela al pausar la actividad. Sigue el mecanismo de exportación manual de tu versión de laboratorio. No hay enlace de red APK-portal.
 
-## Visor local
-Abre tools/report_viewer.html en el navegador y selecciona manualmente un informe JSON del laboratorio. El visor no tiene backend ni envía datos. No es un portal online ni de administración remota.
+## Git (desde tu repositorio)
+    git status
+    git add portal/server.py portal/dashboard.html portal/dashboard.css portal/dashboard.js portal/test_portal.py tools/check_server.py README.md
+    git diff --cached --stat
+    git commit -m "feat(portal): redesign local laboratory dashboard and add report filters"
+    git push
 
-## v1.1 — Consentimiento, diseño y guardado incremental
-Antes de ejecutar una prueba se muestra un aviso y se requiere aceptación. El panel tiene acciones visibles y una barra de estado. Cada prueba de la sesión completa guarda atómicamente un único informe JSON local (incluso si se detiene). No se inicia trabajo en segundo plano; si Android pausa la actividad, la sesión se cancela. Los informes solo contienen agregados, sin contenido SMS, remitentes, historial, identificadores ni ubicación. Protección familiar utiliza tres ejemplos ficticios, no captura búsquedas. El visor local admite informes parciales. La notificación es un indicador dentro de la propia aplicación, no una notificación persistente de Android ni un servicio.
+No incluyas .venv, .buildozer, APKs o informes privados en Git.
 
-## v1.2 — APK y portal HTTP de consulta
-Desde la raíz, ejecuta `python portal/server.py` y abre http://127.0.0.1:8080. El portal es local y de solo lectura. Incluye un informe de ejemplo identificado expresamente como generado en escritorio, no en Android. Puedes eliminar ese ejemplo y copiar manualmente los informes agregados que genera la APK en portal/reports. No existe enlace directo al dispositivo, transferencia automática, recolección de SMS privados o historial ni control remoto. El aviso inicial de consentimiento y la cancelación en segundo plano de v1.1 se conservan.
+## Validación
+Pruebas de Python y HTTP ejecutadas en el entorno de desarrollo; la APK no fue recompilada ni instalada aquí. No se valida el renderizado visual en un navegador de Android.

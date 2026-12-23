@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thanatos | Control Center</title><link rel="stylesheet" href="/dashboard.css"><script defer src="/dashboard.js"></script></head>
+<body>
+<aside>
+<div class="brand"><div class="logo">T</div><div>THANATOS<small>Security laboratory</small></div></div>
+<nav aria-label="Secciones">
+<button data-tab="overview" aria-current="page">Resumen</button>
+<button data-tab="storage">Almacenamiento</button>
+<button data-tab="privacy">Privacidad y familia</button>
+<button data-tab="performance">Rendimiento</button>
+<button data-tab="reports">Informes</button>
+</nav>
+<div class="sidefoot">Consulta local · Solo lectura<br>v1.4</div>
+</aside>
+<main>
+<header><div><h1 id="page-title">Centro de control</h1><p>Resultados de experimentos de seguridad</p></div><div class="actions"><span id="health" class="pill" role="status">Comprobando…</span><button id="refresh">Actualizar</button></div></header>
+<div class="notice">Informes manuales y datos de laboratorio. No hay conexión directa, seguimiento ni control del teléfono.</div>
+<div class="toolbar"><label for="report">Informe seleccionado</label><select id="report"></select><span id="count">{{REPORT_COUNT}} informes</span></div>
+<div id="error" role="alert"></div>
+<section id="overview" class="page">
+<div class="grid" id="overview-cards"></div>
+<div class="split"><article><h2>Progreso del experimento</h2><p id="progress-label">Pendiente</p><progress id="progress" max="1" value="0"></progress><p id="origin"></p></article><article><h2>Privacidad</h2><div id="privacy-bars"></div><p>Modelo de permisos, no auditoría de otras aplicaciones.</p></article></div>
+<article><h2>Actividad reciente</h2><div id="recent"></div></article>
+</section>
+<section id="storage" class="page" hidden><div class="grid" id="storage-cards"></div><article><h2>Uso del almacenamiento</h2><p id="storage-label"></p><progress id="storage-progress" max="100" value="0"></progress></article></section>
+<section id="privacy" class="page" hidden><div class="grid" id="privacy-cards"></div><article><h2>Protección familiar</h2><p>Recuentos de escenarios ficticios y SMS incluidos en el laboratorio. No se muestran conversaciones privadas, ubicación ni historiales.</p></article></section>
+<section id="performance" class="page" hidden><div class="grid" id="performance-cards"></div><article><h2>Tiempo de cálculo por informe</h2><div id="time-bars"></div><p>Valores registrados por las pruebas; los informes de escritorio no equivalen a mediciones en Android.</p></article></section>
+<section id="reports" class="page" hidden><article><div class="headline"><h2>Histórico</h2><select id="filter" aria-label="Filtrar por estado"><option value="">Todos los estados</option><option value="completed">Completado</option><option value="running">En ejecución</option><option value="cancelled">Cancelado</option><option value="completed_with_errors">Con errores</option></select><a href="/api/summary">JSON</a></div><div class="table-wrap"><table><thead><tr><th>Fecha UTC</th><th>Origen</th><th>Estado</th><th>Archivos</th><th>CPU (ms)</th></tr></thead><tbody id="history"></tbody></table></div></article></section>
+<footer>Thanatos MWR · Academic security laboratory</footer>
+</main></body></html>
