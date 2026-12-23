@@ -53,10 +53,29 @@ class PortalTests(unittest.TestCase):
         self.addCleanup(server.shutdown)
         opener = build_opener(ProxyHandler({}))
         base = f"http://{HOST}:{server.server_port}"
-        for path in ("/", "/dashboard.css", "/dashboard.js", "/health", "/api/summary"):
+        for path in ("/", "/dashboard.css", "/dashboard.js", "/health", "/api/summary", "/api/crypto"):
             with opener.open(base+path, timeout=3) as response:
                 self.assertEqual(response.status, 200)
                 self.assertTrue(response.read())
         with self.assertRaises(HTTPError) as error:
             opener.open(Request(base+"/", data=b"{}", method="POST"), timeout=3)
         self.assertEqual(error.exception.code, 405)
+
+    def test_crypto_allowlist(self):
+        from server import load_crypto
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)/"crypto.json"
+            p.write_text(json.dumps({"scope":"Offline fixed-fixture experiment; no network or private input",
+                                     "algorithm":"AES-256-GCM","iterations":50,
+                                     "entropy_ciphertext_bits_per_byte":99,
+                                     "tamper_rejected":True,"private":"secret"}))
+            result = load_crypto(p)
+            self.assertEqual(result["metrics"]["iterations"],50)
+            self.assertIsNone(result["metrics"]["entropy_ciphertext_bits_per_byte"])
+            self.assertTrue(result["checks"]["tamper_rejected"])
+            self.assertNotIn("secret",json.dumps(result))
+
+    def test_missing_crypto(self):
+        from server import load_crypto
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertIsNone(load_crypto(Path(tmp)/"missing.json"))

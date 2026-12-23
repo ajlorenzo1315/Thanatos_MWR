@@ -48,3 +48,33 @@ No incluyas .venv, .buildozer, APKs o informes privados en Git.
 
 ## Validación
 Pruebas de Python y HTTP ejecutadas en el entorno de desarrollo; la APK no fue recompilada ni instalada aquí. No se valida el renderizado visual en un navegador de Android.
+
+## v1.5 — ampliación de análisis histórico Android
+La APK no cambia. Se añaden experimentos offline en escritorio, inventario de APK de solo lectura, documentación y pruebas. El portal sigue siendo de consulta local; no se añade envío desde Android ni un receptor remoto.
+
+    python -m pip install -r requirements-lab.txt
+    python experiments/crypto/crypto_lab.py
+    python experiments/apk_inventory.py mobile/bin/thanatosmwr-1.2.0-x86-debug.apk
+    python -m unittest discover -s tests -v
+
+El inventario requiere la APK real del alumno (no incluida). Consulta docs/MEMORIA_BORRADOR.md y docs/VIDEO.md. El JSON criptográfico de ejemplo contiene mediciones de escritorio, no de Android. No demuestra HTTPS.
+
+Para documentar tu propio emulador (WSL):
+    ADB_WIN="/mnt/c/Users/ajlor/AppData/Local/Android/Sdk/platform-tools/adb.exe"
+    "$ADB_WIN" -s emulator-5554 shell getprop ro.build.version.release
+    "$ADB_WIN" -s emulator-5554 shell getprop ro.build.version.sdk
+    "$ADB_WIN" -s emulator-5554 shell getprop ro.build.version.security_patch
+    "$ADB_WIN" -s emulator-5554 shell uname -m
+
+Commit sugerido:
+    git add experiments/crypto/crypto_lab.py experiments/apk_inventory.py tests/test_lab15.py requirements-lab.txt docs/ README.md
+    git commit -m "feat(lab): add offline cryptography and read-only APK inventory"
+
+## v1.6 — trazabilidad y panel criptográfico
+Ejecuta `python experiments/crypto/crypto_lab.py`, después `python portal/server.py` y abre la sección Criptografía. El endpoint de solo lectura /api/crypto muestra métricas y verificaciones del fichero local fijo, sin claves ni payloads arbitrarios. Se conserva la APK v1.2 y no cambia su red. Consulta docs/MATRIZ_REQUISITOS.md para el protocolo y los huecos del ejercicio.
+
+## v1.7 — comparación real HTTP/HTTPS (independiente)
+Requiere OpenSSL en WSL. Ejecuta:
+    python experiments/tls_demo.py
+    python -m unittest discover -s tests -v
+Se crean dos listeners temporales en loopback para una respuesta fija de prueba. Se verifica el certificado efímero y se comprueba que rechaza una CA no confiable. No se instala ningún certificado en Android ni se conecta con la APK. Se eliminan automáticamente los certificados temporales al terminar. El portal sigue en HTTP de solo lectura y no acepta datos remotos. El resultado se guarda en evidence/tls_demo.json.

@@ -10,9 +10,10 @@
 <button data-tab="storage">Almacenamiento</button>
 <button data-tab="privacy">Privacidad y familia</button>
 <button data-tab="performance">Rendimiento</button>
+<button data-tab="crypto">Criptografía</button>
 <button data-tab="reports">Informes</button>
 </nav>
-<div class="sidefoot">Consulta local · Solo lectura<br>v1.4</div>
+<div class="sidefoot">Consulta local · Solo lectura<br>v1.6</div>
 </aside>
 <main>
 <header><div><h1 id="page-title">Centro de control</h1><p>Resultados de experimentos de seguridad</p></div><div class="actions"><span id="health" class="pill" role="status">Comprobando…</span><button id="refresh">Actualizar</button></div></header>
@@ -27,6 +28,12 @@
 <section id="storage" class="page" hidden><div class="grid" id="storage-cards"></div><article><h2>Uso del almacenamiento</h2><p id="storage-label"></p><progress id="storage-progress" max="100" value="0"></progress></article></section>
 <section id="privacy" class="page" hidden><div class="grid" id="privacy-cards"></div><article><h2>Protección familiar</h2><p>Recuentos de escenarios ficticios y SMS incluidos en el laboratorio. No se muestran conversaciones privadas, ubicación ni historiales.</p></article></section>
 <section id="performance" class="page" hidden><div class="grid" id="performance-cards"></div><article><h2>Tiempo de cálculo por informe</h2><div id="time-bars"></div><p>Valores registrados por las pruebas; los informes de escritorio no equivalen a mediciones en Android.</p></article></section>
+<section id="crypto" class="page" hidden>
+<p>Experimento offline ejecutado en escritorio sobre una muestra fija. No cifra las comunicaciones del portal ni contiene datos de Android.</p>
+<div class="grid" id="crypto-cards"></div>
+<div class="split"><article><h2>Entropía (bits/byte)</h2><div id="entropy-bars"></div></article><article><h2>Pruebas de autenticidad</h2><div id="crypto-checks"></div></article></div>
+<article><h2>Rendimiento criptográfico</h2><div id="crypto-times"></div><a href="/api/crypto">Resultados JSON</a></article>
+</section>
 <section id="reports" class="page" hidden><article><div class="headline"><h2>Histórico</h2><select id="filter" aria-label="Filtrar por estado"><option value="">Todos los estados</option><option value="completed">Completado</option><option value="running">En ejecución</option><option value="cancelled">Cancelado</option><option value="completed_with_errors">Con errores</option></select><a href="/api/summary">JSON</a></div><div class="table-wrap"><table><thead><tr><th>Fecha UTC</th><th>Origen</th><th>Estado</th><th>Archivos</th><th>CPU (ms)</th></tr></thead><tbody id="history"></tbody></table></div></article></section>
 <footer>Thanatos MWR · Academic security laboratory</footer>
 </main></body></html>

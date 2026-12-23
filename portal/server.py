@@ -69,6 +69,32 @@ def load_reports(directory=REPORT_DIR):
             continue
     return reports
 
+CRYPTO_PATH = Path(__file__).resolve().parents[1] / "evidence" / "crypto_lab.json"
+CRYPTO_FIELDS = (
+    "iterations", "plaintext_bytes", "ciphertext_and_tag_bytes", "nonce_bytes",
+    "entropy_plaintext_bits_per_byte", "entropy_ciphertext_bits_per_byte",
+    "encrypt_median_ms", "decrypt_median_ms",
+)
+CHECK_FIELDS = ("sha256_equal", "wrong_key_rejected", "tamper_rejected",
+                "different_aad_rejected", "different_nonce_changes_ciphertext")
+
+def load_crypto(path=CRYPTO_PATH):
+    try:
+        if path.is_symlink() or path.stat().st_size > 32768:
+            return None
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or data.get("scope") != "Offline fixed-fixture experiment; no network or private input" or data.get("algorithm") != "AES-256-GCM":
+            return None
+        metrics = {k: number(data.get(k)) for k in CRYPTO_FIELDS}
+        for k in ("entropy_plaintext_bits_per_byte", "entropy_ciphertext_bits_per_byte"):
+            if metrics[k] is not None and metrics[k] > 8:
+                metrics[k] = None
+        return {"source": "Desktop offline experiment", "algorithm": "AES-256-GCM",
+                "metrics": metrics,
+                "checks": {k: data.get(k) if type(data.get(k)) is bool else None for k in CHECK_FIELDS}}
+    except (OSError, ValueError, TypeError):
+        return None
+
 def dashboard(reports):
     # JSON is served separately. No report content is interpolated into HTML.
     template = Path(__file__).with_name("dashboard.html").read_text(encoding="utf-8")
@@ -96,6 +122,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send_body(200, path.read_text(encoding="utf-8"), kind + "; charset=utf-8")
         elif self.path == "/api/summary":
             self.send_body(200, json.dumps(load_reports(), ensure_ascii=False), "application/json")
+        elif self.path == "/api/crypto":
+            self.send_body(200, json.dumps(load_crypto(), ensure_ascii=False), "application/json")
         elif self.path == "/health":
             self.send_body(200, '{"status":"online","mode":"local_read_only"}', "application/json")
         else:
