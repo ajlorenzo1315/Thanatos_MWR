@@ -78,3 +78,7 @@ Requiere OpenSSL en WSL. Ejecuta:
     python experiments/tls_demo.py
     python -m unittest discover -s tests -v
 Se crean dos listeners temporales en loopback para una respuesta fija de prueba. Se verifica el certificado efímero y se comprueba que rechaza una CA no confiable. No se instala ningún certificado en Android ni se conecta con la APK. Se eliminan automáticamente los certificados temporales al terminar. El portal sigue en HTTP de solo lectura y no acepta datos remotos. El resultado se guarda en evidence/tls_demo.json.
+
+## v1.8 — aplicación integrada
+La interfaz Android pasa a v1.8 y añade integridad SHA-256/HMAC, entropía de muestra fija y equivalencia de expresiones aritméticas. La sesión completa guarda ocho etapas. La prueba AES del proveedor Android es un vector fijo público de mensaje vacío (AES-128-GCM), disponible como acción separada; no está probada en emulador aquí y no cifra archivos ni envía datos. AES-256-GCM y la comparación TLS de escritorio siguen siendo experimentos separados. Se desactiva android.allow_backup. No se añaden permisos ni red.
+Para actualizar la aplicación, recompila desde mobile con buildozer -v android debug y usa el APK v1.8.0 recién generado. Se conservan el identificador de paquete y la ABI x86; no es necesario borrar .buildozer. En caso de firma incompatible, comprueba primero las firmas y no desinstales sin conservar datos.

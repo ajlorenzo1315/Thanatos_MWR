@@ -7,7 +7,7 @@ const metrics={
 overview:["Archivos analizados","Grupos duplicados","SMS de prueba (recuento)","Accesos denegados (modelo)"],
 storage:["Espacio total (bytes)","Espacio disponible (bytes)","Bytes recuperables","Grupos duplicados"],
 privacy:["Accesos permitidos (modelo)","Accesos denegados (modelo)","SMS de prueba (recuento)","Escenarios familiares ficticios","Escenarios para revisión"],
-performance:["CPU del proceso (ms)","Tiempo de cálculo (ms)"]
+performance:["CPU del proceso (ms)","Tiempo de cálculo (ms)","Entropía muestra fija (bits/byte)","Variantes aritméticas","Entradas por variante"]
 };
 const value=(r,k)=>r?.metrics?.[k];
 const fmt=v=>typeof v==="number"&&Number.isFinite(v)?v.toLocaleString("es-ES",{maximumFractionDigits:2}):"Pendiente";

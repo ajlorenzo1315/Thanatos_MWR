@@ -17,7 +17,7 @@ source.include_exts = py,png,jpg,kv,json,txt
 source.exclude_dirs = tests,bin,evidence,__pycache__,.venv
 source.include_patterns = test_data/*
 
-version = 1.2.0
+version = 1.8.0
 
 requirements = python3,kivy,pyjnius
 
@@ -285,7 +285,7 @@ osx.kivy_version = 2.2.0
 # android.numeric_version = 1
 
 # (bool) enables Android auto backup feature (Android API >=23)
-android.allow_backup = True
+android.allow_backup = False
 
 # (str) XML file for custom backup rules (see official auto backup documentation)
 # android.backup_rules =

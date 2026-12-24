@@ -6,12 +6,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
 
+from modules.integrity_lab import integrity_lab, equivalence_lab
 from modules.lab import performance, sms_summary
 from modules.storage import create_demo_files, analyze_demo_files, storage_information
 from modules.privacy_lab import run_privacy_experiment
 
 SCOPE = "Academic laboratory; synthetic data only"
-STEPS = ("storage", "duplicates", "privacy", "sms", "performance", "family_demo")
+STEPS = ("storage", "duplicates", "privacy", "sms", "performance", "family_demo", "integrity", "equivalence")
 
 def family_demo():
     """Fixed fictional examples. Does not read browsing/search history."""
@@ -65,6 +66,10 @@ class ReportSession:
                 result = sms_summary()
             elif key == "performance":
                 result = performance()
+            elif key == "integrity":
+                result = integrity_lab()
+            elif key == "equivalence":
+                result = equivalence_lab()
             else:
                 examples = family_demo()
                 result = {"example_count": len(examples),

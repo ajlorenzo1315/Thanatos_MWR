@@ -20,6 +20,7 @@ from modules.system_info import get_system_info
 from modules.exposure_lab import load_test_messages, run_exposure_experiment
 from modules.privacy_lab import run_privacy_experiment
 from modules.lab import performance
+from modules.integrity_lab import integrity_lab, equivalence_lab, android_aes_selftest
 from modules.session import ReportSession, STEPS, family_demo
 
 BG = (0.055, 0.085, 0.12, 1)
@@ -38,14 +39,15 @@ NOTICE = (
     "y se guardan en la carpeta privada de la aplicación. No se exportan "
     "textos de SMS ni remitentes. No se accede a SMS reales, historial de "
     "búsquedas, ubicación, pantalla, micrófono ni otras aplicaciones. "
-    "No hay transmisiones de red. Al salir a segundo plano se cancela "
+    "Las pruebas de integridad, AES y equivalencia usan muestras públicas fijas. No hay transmisiones de red. Al salir a segundo plano se cancela "
     "la ejecución activa."
 )
 
 LABELS = {
     "storage": "Almacenamiento", "duplicates": "Duplicados",
     "privacy": "Privacidad", "sms": "SMS de prueba",
-    "performance": "Rendimiento", "family_demo": "Protección familiar"
+    "performance": "Rendimiento", "family_demo": "Protección familiar",
+    "integrity": "Integridad", "equivalence": "Equivalencia"
 }
 
 class Surface(BoxLayout):
@@ -85,7 +87,7 @@ class ThanatosApp(App):
         header = Surface(orientation="vertical", padding=dp(12), size_hint_y=None,
                          height=dp(85), spacing=dp(4))
         header.add_widget(label("THANATOS / MWR", 23, 33, TEAL))
-        header.add_widget(label("Laboratorio académico  •  v1.2", 13, 25, MUTED))
+        header.add_widget(label("Laboratorio académico  •  v1.8", 13, 25, MUTED))
         root.add_widget(header)
         run_card = Surface(orientation="vertical", padding=dp(12), spacing=dp(5),
                            size_hint_y=None, height=dp(166))
@@ -93,7 +95,7 @@ class ThanatosApp(App):
         run_card.add_widget(self.status)
         self.progress = ProgressBar(max=len(STEPS), value=0, size_hint_y=None, height=dp(12))
         run_card.add_widget(self.progress)
-        self.step_label = label("0 de 6 pruebas", 12, 22, MUTED)
+        self.step_label = label(f"0 de {len(STEPS)} pruebas", 12, 22, MUTED)
         run_card.add_widget(self.step_label)
         controls = BoxLayout(spacing=dp(8), size_hint_y=None, height=dp(46))
         self.run_button = button("Iniciar experimento", (0.10, 0.45, 0.37, 1), 46)
@@ -116,7 +118,8 @@ class ThanatosApp(App):
             ("Privacidad", run_privacy_experiment), ("SMS protegidos", lambda: self.sms(False)),
             ("Exposición simulada", lambda: self.sms(True)),
             ("Rendimiento", performance), ("Protección familiar", self.family),
-            ("Último informe", self.show_report)
+            ("Integridad HMAC", integrity_lab), ("AES: prueba fija", android_aes_selftest),
+            ("Equivalencia", equivalence_lab), ("Último informe", self.show_report)
         ]
         grid = GridLayout(cols=2, spacing=dp(7), size_hint_y=None,
                           row_default_height=dp(49), row_force_default=True)
@@ -196,7 +199,7 @@ class ThanatosApp(App):
             self.session = ReportSession(self.demo_dir, self.report_dir)
             self.progress.value = 0
             self.status.text = "Ejecutando • informe local"
-            self.step_label.text = "0 de 6 pruebas"
+            self.step_label.text = f"0 de {len(STEPS)} pruebas"
             self.update_controls()
             self.display("Informe iniciado.\n" + str(self.session.path))
             self.pending = Clock.schedule_once(self.advance, 0.15)
